@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T03:14:54-03:00",
+  "generatedAt": "2026-11-29T03:15:10-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-11-28",
-  "celebration": "34ª Semana do Tempo Comum",
-  "color": "verde",
+  "date": "2026-11-29",
+  "celebration": "1º Domingo do Advento",
+  "color": "roxo",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Ap 22,1-7",
+      "reference": "Is 63,16b-17.19b;64,2b-7",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura do Livro do Apocalipse de São João."
+              "text": "Leitura do Livro do Profeta Isaías."
             }
           ]
         },
@@ -23,35 +23,36 @@
           "role": "text",
           "segments": [
             {
-              "text": "A mim, João,"
+              "verse": "16b",
+              "text": "Senhor, tu és nosso Pai, nosso redentor; eterno é o teu nome."
             },
             {
-              "verse": "1",
-              "text": "o anjo do Senhor mostrou-me um rio de água viva, o qual brilhava como cristal. O rio brotava do trono de Deus e do Cordeiro."
+              "verse": "17",
+              "text": "Como nos deixaste andar longe de teus caminhos e endureceste nossos corações para não termos o teu temor? Por amor de teus servos, das tribos de tua herança, volta atrás."
             },
             {
-              "verse": "2",
-              "text": "No meio da praça, de cada lado do rio, estão plantadas árvores da vida; elas dão frutos doze vezes por ano; em cada mês elas dão fruto; suas folhas servem para curar as nações."
+              "verse": "19b",
+              "text": "Ah! se rompesses os céus e descesses! As montanhas se desmanchariam diante de ti. 64,2b Desceste, pois, e as montanhas se derreteram diante de ti."
             },
             {
               "verse": "3",
-              "text": "Já não haverá maldição alguma. Na cidade estará o trono de Deus e do Cordeiro e seus servos poderão prestar-lhe culto."
+              "text": "Nunca se ouviu dizer nem chegou aos ouvidos de ninguém, jamais olhos viram que um Deus, exceto tu, tenha feito tanto pelos que nele esperam."
             },
             {
               "verse": "4",
-              "text": "Verão a sua face e o seu nome estará sobre suas frontes."
+              "text": "Vens ao encontro de quem pratica a justiça com alegria, de quem se lembra de ti em teus caminhos. Tu te irritaste, porque nós pecamos; é nos caminhos de outrora que seremos salvos."
             },
             {
               "verse": "5",
-              "text": "Não haverá mais noite: não se precisará mais da luz da lâmpada, nem da luz do sol, porque o Senhor Deus vai brilhar sobre eles e eles reinarão para toda a eternidade."
+              "text": "Todos nós nos tornamos imundície, e todas as nossas boas obras são como um pano sujo; murchamos todos como folhas, e nossas maldades empurram-nos como o vento."
             },
             {
               "verse": "6",
-              "text": "Então o anjo disse-me: \"Estas palavras são dignas de fé e verdadeiras, pois o Senhor, o Deus que inspira os profetas, enviou o seu Anjo, para mostrar aos seus servos o que deve acontecer muito em breve."
+              "text": "Não há quem invoque teu nome, quem se levante para encontrar-se contigo; escondeste de nós tua face e nos entregaste à mercê da nossa maldade."
             },
             {
               "verse": "7",
-              "text": "Eis que eu venho em breve. Feliz aquele que observa as palavras da profecia deste livro\"."
+              "text": "Assim mesmo, Senhor, tu és nosso pai, nós somos barro; tu, nosso oleiro, e nós todos, obra de tuas mãos."
             }
           ]
         },
@@ -76,13 +77,13 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 94(95),1-2.3-5.6-7 (R. 1Cor 16,22b e Ap 22,20c)",
+      "reference": "Sl 79(80),2ac.3b.15-16.18-19 (R. 4)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Amém! Vem, ó Senhor Jesus! Amém!"
+              "text": "Iluminai a vossa face sobre nós, convertei-nos, para que sejamos salvos!"
             }
           ]
         },
@@ -90,7 +91,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Amém! Vem, ó Senhor Jesus! Amém!"
+              "text": "Iluminai a vossa face sobre nós, convertei-nos, para que sejamos salvos!"
             }
           ]
         },
@@ -98,7 +99,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Vinde, exultemos de alegria no Senhor, aclamemos o Rochedo que nos salva! Ao seu encontro caminhemos com louvores, e com cantos de alegria o celebremos!"
+              "text": "Ó Pastor de Israel, prestai ouvidos. Vós que sobre os querubins vos assentais, aparecei cheio de glória e esplendor! Despertai vosso poder, ó nosso Deus e vinde logo nos trazer a salvação!"
             }
           ]
         },
@@ -106,7 +107,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Na verdade, o Senhor é o grande Deus, o grande Rei, muito maior que os deuses todos. Tem nas mãos as profundezas dos abismos, e as alturas das montanhas lhe pertencem; o mar é dele, pois foi ele quem o fez, e a terra firme suas mãos a modelaram."
+              "text": "Voltai-vos para nós, Deus do universo! Olhai dos altos céus e observai. Visitai a vossa vinha e protegei-a! Foi a vossa mão direita que a plantou; protegei-a, e ao rebento que firmastes!"
             }
           ]
         },
@@ -114,7 +115,74 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Vinde adoremos e prostremo-nos por terra, e ajoelhemos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso Pastor, e nós somos o seu povo e seu rebanho, as ovelhas que conduz com sua mão."
+              "text": "Pousai a mão por sobre o vosso protegido, o filho do homem que escolhestes para vós! E nunca mais vos deixaremos, Senhor Deus! Dai-nos vida, e louvaremos vosso nome!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "second",
+      "title": "Segunda Leitura",
+      "reference": "1Cor 1,3-9",
+      "lines": [
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Leitura da Primeira Carta de São Paulo aos Coríntios."
+            }
+          ]
+        },
+        {
+          "role": "text",
+          "segments": [
+            {
+              "text": "Irmãos:"
+            },
+            {
+              "verse": "3",
+              "text": "Para vós, graça e paz, da parte de Deus, nosso Pai, e do Senhor Jesus Cristo."
+            },
+            {
+              "verse": "4",
+              "text": "Dou graças a Deus sempre a vosso respeito, por causa da graça que Deus vos concedeu em Cristo Jesus:"
+            },
+            {
+              "verse": "5",
+              "text": "Nele fostes enriquecidos em tudo, em toda palavra e em todo conhecimento,"
+            },
+            {
+              "verse": "6",
+              "text": "à medida que o testemunho sobre Cristo se confirmou entre vós."
+            },
+            {
+              "verse": "7",
+              "text": "Assim, não tendes falta de nenhum dom, vós que aguardais a revelação do Senhor nosso, Jesus Cristo."
+            },
+            {
+              "verse": "8",
+              "text": "É ele também que vos dará perseverança em vosso procedimento irrepreensível, até ao fim, até ao dia de nosso Senhor, Jesus Cristo."
+            },
+            {
+              "verse": "9",
+              "text": "Deus é fiel; por ele fostes chamados à comunhão com seu Filho, Jesus Cristo, Senhor nosso."
+            }
+          ]
+        },
+        {
+          "role": "versicle",
+          "segments": [
+            {
+              "text": "Palavra do Senhor."
+            }
+          ]
+        },
+        {
+          "role": "response",
+          "segments": [
+            {
+              "text": "Graças a Deus."
             }
           ]
         }
@@ -123,7 +191,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Lc 21,34-36",
+      "reference": "Mc 13,33-37",
       "lines": [
         {
           "role": "versicle",
@@ -137,7 +205,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Vigiai e orai para ficardes de pé, ante o filho do Homem!"
+              "text": "Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!"
             }
           ]
         },
@@ -145,7 +213,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo Lucas."
+              "text": "Proclamação do Evangelho de Jesus Cristo segundo Marcos."
             }
           ]
         },
@@ -164,16 +232,24 @@
               "text": "Naquele tempo, disse Jesus aos seus discípulos:"
             },
             {
+              "verse": "33",
+              "text": "\"Cuidado! Ficai atentos, porque não sabeis quando chegará o momento."
+            },
+            {
               "verse": "34",
-              "text": "\"Tomai cuidado para que vossos corações não fiquem insensíveis por causa da gula, da embriaguez e das preocupações da vida, e esse dia não caia de repente sobre vós;"
+              "text": "É como um homem que, ao partir para o estrangeiro, deixou sua casa sob a responsabilidade de seus empregados, distribuindo a cada um sua tarefa. E mandou o porteiro ficar vigiando."
             },
             {
               "verse": "35",
-              "text": "pois esse dia cairá como uma armadilha sobre todos os habitantes de toda a terra."
+              "text": "Vigiai, portanto, porque não sabeis quando o dono da casa vem: à tarde, à meia-noite, de madrugada ou ao amanhecer."
             },
             {
               "verse": "36",
-              "text": "Portanto, ficai atentos e orai a todo momento, a fim de terdes força para escapar de tudo o que deve acontecer e para ficardes em pé diante do Filho do Homem\"."
+              "text": "Para que não suceda que, vindo de repente, ele vos encontre dormindo."
+            },
+            {
+              "verse": "37",
+              "text": "O que vos digo, digo a todos: Vigiai!\""
             }
           ]
         },
