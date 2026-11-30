@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T03:15:10-03:00",
+  "generatedAt": "2026-11-30T03:23:13-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-11-29",
-  "celebration": "1º Domingo do Advento",
-  "color": "roxo",
+  "date": "2026-11-30",
+  "celebration": "Santo André, Apóstolo – Festa",
+  "color": "vermelho",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Is 63,16b-17.19b;64,2b-7",
+      "reference": "Rm 10,9-18",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura do Livro do Profeta Isaías."
+              "text": "Leitura da Carta de São Paulo aos Romanos."
             }
           ]
         },
@@ -23,36 +23,47 @@
           "role": "text",
           "segments": [
             {
-              "verse": "16b",
-              "text": "Senhor, tu és nosso Pai, nosso redentor; eterno é o teu nome."
+              "text": "Irmãos,"
+            },
+            {
+              "verse": "9",
+              "text": "se, com tua boca, confessares Jesus como Senhor e, no teu coração, creres que Deus o ressuscitou dos mortos, serás salvo."
+            },
+            {
+              "verse": "10",
+              "text": "É crendo no coração que se alcança a justiça e é confessando a fé com a boca que se consegue a salvação."
+            },
+            {
+              "verse": "11",
+              "text": "Pois a Escritura diz: \"Todo aquele que nele crer não ficará confundido\"."
+            },
+            {
+              "verse": "12",
+              "text": "Portanto, não importa a diferença entre judeu e grego; todos têm o mesmo Senhor, que é generoso para com todos os que o invocam."
+            },
+            {
+              "verse": "13",
+              "text": "De fato, todo aquele que invocar o Nome do Senhor será salvo."
+            },
+            {
+              "verse": "14",
+              "text": "Mas, como invocá-lo, sem antes crer nele? E como crer, sem antes ter ouvido falar dele? E como ouvir, sem alguém que pregue?"
+            },
+            {
+              "verse": "15",
+              "text": "E como pregar, sem ser enviado para isso? Assim é que está escrito: \"Quão belos são os pés dos que anunciam o bem\"."
+            },
+            {
+              "verse": "16",
+              "text": "Mas nem todos obedeceram à Boa-nova. Pois Isaías diz: \"Senhor, quem acreditou em nossa pregação?\""
             },
             {
               "verse": "17",
-              "text": "Como nos deixaste andar longe de teus caminhos e endureceste nossos corações para não termos o teu temor? Por amor de teus servos, das tribos de tua herança, volta atrás."
+              "text": "Logo, a fé vem da pregação e a pregação se faz pela palavra de Cristo."
             },
             {
-              "verse": "19b",
-              "text": "Ah! se rompesses os céus e descesses! As montanhas se desmanchariam diante de ti. 64,2b Desceste, pois, e as montanhas se derreteram diante de ti."
-            },
-            {
-              "verse": "3",
-              "text": "Nunca se ouviu dizer nem chegou aos ouvidos de ninguém, jamais olhos viram que um Deus, exceto tu, tenha feito tanto pelos que nele esperam."
-            },
-            {
-              "verse": "4",
-              "text": "Vens ao encontro de quem pratica a justiça com alegria, de quem se lembra de ti em teus caminhos. Tu te irritaste, porque nós pecamos; é nos caminhos de outrora que seremos salvos."
-            },
-            {
-              "verse": "5",
-              "text": "Todos nós nos tornamos imundície, e todas as nossas boas obras são como um pano sujo; murchamos todos como folhas, e nossas maldades empurram-nos como o vento."
-            },
-            {
-              "verse": "6",
-              "text": "Não há quem invoque teu nome, quem se levante para encontrar-se contigo; escondeste de nós tua face e nos entregaste à mercê da nossa maldade."
-            },
-            {
-              "verse": "7",
-              "text": "Assim mesmo, Senhor, tu és nosso pai, nós somos barro; tu, nosso oleiro, e nós todos, obra de tuas mãos."
+              "verse": "18",
+              "text": "Então, eu pergunto: Será que eles não ouviram? Certamente que ouviram, pois \"a voz deles se espalhou por toda a terra, e as suas palavras chegaram aos confins do mundo\"."
             }
           ]
         },
@@ -77,13 +88,13 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 79(80),2ac.3b.15-16.18-19 (R. 4)",
+      "reference": "Sl 18(19A),2-3.4-5 (R. 5a)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Iluminai a vossa face sobre nós, convertei-nos, para que sejamos salvos!"
+              "text": "Seu som ressoa e se espalha em toda terra."
             }
           ]
         },
@@ -91,7 +102,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Iluminai a vossa face sobre nós, convertei-nos, para que sejamos salvos!"
+              "text": "Seu som ressoa e se espalha em toda terra."
             }
           ]
         },
@@ -99,7 +110,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Ó Pastor de Israel, prestai ouvidos. Vós que sobre os querubins vos assentais, aparecei cheio de glória e esplendor! Despertai vosso poder, ó nosso Deus e vinde logo nos trazer a salvação!"
+              "text": "Os céus proclamam a glória do Senhor, e o firmamento, a obra de suas mãos; o dia ao dia transmite esta mensagem, a noite à noite publica esta notícia."
             }
           ]
         },
@@ -107,82 +118,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Voltai-vos para nós, Deus do universo! Olhai dos altos céus e observai. Visitai a vossa vinha e protegei-a! Foi a vossa mão direita que a plantou; protegei-a, e ao rebento que firmastes!"
-            }
-          ]
-        },
-        {
-          "role": "versicle",
-          "segments": [
-            {
-              "text": "Pousai a mão por sobre o vosso protegido, o filho do homem que escolhestes para vós! E nunca mais vos deixaremos, Senhor Deus! Dai-nos vida, e louvaremos vosso nome!"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": "second",
-      "title": "Segunda Leitura",
-      "reference": "1Cor 1,3-9",
-      "lines": [
-        {
-          "role": "rubric",
-          "segments": [
-            {
-              "text": "Leitura da Primeira Carta de São Paulo aos Coríntios."
-            }
-          ]
-        },
-        {
-          "role": "text",
-          "segments": [
-            {
-              "text": "Irmãos:"
-            },
-            {
-              "verse": "3",
-              "text": "Para vós, graça e paz, da parte de Deus, nosso Pai, e do Senhor Jesus Cristo."
-            },
-            {
-              "verse": "4",
-              "text": "Dou graças a Deus sempre a vosso respeito, por causa da graça que Deus vos concedeu em Cristo Jesus:"
-            },
-            {
-              "verse": "5",
-              "text": "Nele fostes enriquecidos em tudo, em toda palavra e em todo conhecimento,"
-            },
-            {
-              "verse": "6",
-              "text": "à medida que o testemunho sobre Cristo se confirmou entre vós."
-            },
-            {
-              "verse": "7",
-              "text": "Assim, não tendes falta de nenhum dom, vós que aguardais a revelação do Senhor nosso, Jesus Cristo."
-            },
-            {
-              "verse": "8",
-              "text": "É ele também que vos dará perseverança em vosso procedimento irrepreensível, até ao fim, até ao dia de nosso Senhor, Jesus Cristo."
-            },
-            {
-              "verse": "9",
-              "text": "Deus é fiel; por ele fostes chamados à comunhão com seu Filho, Jesus Cristo, Senhor nosso."
-            }
-          ]
-        },
-        {
-          "role": "versicle",
-          "segments": [
-            {
-              "text": "Palavra do Senhor."
-            }
-          ]
-        },
-        {
-          "role": "response",
-          "segments": [
-            {
-              "text": "Graças a Deus."
+              "text": "Não são discursos nem frases ou palavras, nem são vozes que possam ser ouvidas; seu som ressoa e se espalha em toda a terra, chega aos confins do universo a sua voz."
             }
           ]
         }
@@ -191,7 +127,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Mc 13,33-37",
+      "reference": "Mt 4,18-22",
       "lines": [
         {
           "role": "versicle",
@@ -205,7 +141,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!"
+              "text": "Vinde após mim, disse o Senhor, e eu ensinarei a pescar gente."
             }
           ]
         },
@@ -213,7 +149,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo Marcos."
+              "text": "Proclamação do Evangelho de Jesus Cristo segundo Mateus."
             }
           ]
         },
@@ -229,27 +165,27 @@
           "role": "text",
           "segments": [
             {
-              "text": "Naquele tempo, disse Jesus aos seus discípulos:"
+              "text": "Naquele tempo,"
             },
             {
-              "verse": "33",
-              "text": "\"Cuidado! Ficai atentos, porque não sabeis quando chegará o momento."
+              "verse": "18",
+              "text": "quando Jesus andava à beira do mar da Galileia, viu dois irmãos: Simão, chamado Pedro, e seu irmão André. Estavam lançando a rede ao mar, pois eram pescadores."
             },
             {
-              "verse": "34",
-              "text": "É como um homem que, ao partir para o estrangeiro, deixou sua casa sob a responsabilidade de seus empregados, distribuindo a cada um sua tarefa. E mandou o porteiro ficar vigiando."
+              "verse": "19",
+              "text": "Jesus disse a eles: \"Segui-me, e eu farei de vós pescadores de homens\"."
             },
             {
-              "verse": "35",
-              "text": "Vigiai, portanto, porque não sabeis quando o dono da casa vem: à tarde, à meia-noite, de madrugada ou ao amanhecer."
+              "verse": "20",
+              "text": "Eles, imediatamente deixaram as redes e o seguiram."
             },
             {
-              "verse": "36",
-              "text": "Para que não suceda que, vindo de repente, ele vos encontre dormindo."
+              "verse": "21",
+              "text": "Caminhando um pouco mais, Jesus viu outros dois irmãos: Tiago, filho de Zebedeu, e seu irmão João. Estavam na barca com seu pai Zebedeu consertando as redes. Jesus os chamou."
             },
             {
-              "verse": "37",
-              "text": "O que vos digo, digo a todos: Vigiai!\""
+              "verse": "22",
+              "text": "Eles, imediatamente deixaram a barca e o pai, e o seguiram."
             }
           ]
         },
