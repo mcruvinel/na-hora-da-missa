@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T03:23:13-03:00",
+  "generatedAt": "2026-12-01T03:21:53-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-11-30",
-  "celebration": "Santo André, Apóstolo – Festa",
-  "color": "vermelho",
+  "date": "2026-12-01",
+  "celebration": "1ª Semana do Advento",
+  "color": "roxo",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Rm 10,9-18",
+      "reference": "Is 11,1-10",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura da Carta de São Paulo aos Romanos."
+              "text": "Leitura do Livro do Profeta Isaías."
             }
           ]
         },
@@ -23,47 +23,47 @@
           "role": "text",
           "segments": [
             {
-              "text": "Irmãos,"
+              "text": "Naqueles dias,"
+            },
+            {
+              "verse": "1",
+              "text": "nascerá uma haste do tronco de Jessé e, a partir da raiz, surgirá o rebento de uma flor;"
+            },
+            {
+              "verse": "2",
+              "text": "sobre ele repousará o espírito do Senhor: espírito de sabedoria e discernimento, espírito de conselho e fortaleza, espírito de ciência e temor de Deus;"
+            },
+            {
+              "verse": "3",
+              "text": "no temor do Senhor encontra ele seu prazer. Ele não julgará pelas aparências que vê nem decidirá somente por ouvir dizer;"
+            },
+            {
+              "verse": "4",
+              "text": "mas trará justiça para os humildes e uma ordem justa para os homens pacíficos; fustigará a terra com a força da sua palavra e destruirá o mau com o sopro dos lábios."
+            },
+            {
+              "verse": "5",
+              "text": "Cingirá a cintura com a correia da justiça e as costas com a faixa da fidelidade."
+            },
+            {
+              "verse": "6",
+              "text": "O lobo e o cordeiro viverão juntos e o leopardo deitar-se-á ao lado do cabrito; o bezerro e o leão comerão juntos e até mesmo uma criança poderá tangê-los."
+            },
+            {
+              "verse": "7",
+              "text": "A vaca e o urso pastarão lado a lado, enquanto suas crias descansam juntas; o leão comerá palha como o boi;"
+            },
+            {
+              "verse": "8",
+              "text": "a criança de peito vai brincar em cima do buraco da cobra venenosa; e o menino desmamado não temerá pôr a mão na toca da serpente."
             },
             {
               "verse": "9",
-              "text": "se, com tua boca, confessares Jesus como Senhor e, no teu coração, creres que Deus o ressuscitou dos mortos, serás salvo."
+              "text": "Não haverá danos nem mortes por todo o meu santo monte: a terra estará tão repleta do saber do Senhor quanto as águas que cobrem o mar."
             },
             {
               "verse": "10",
-              "text": "É crendo no coração que se alcança a justiça e é confessando a fé com a boca que se consegue a salvação."
-            },
-            {
-              "verse": "11",
-              "text": "Pois a Escritura diz: \"Todo aquele que nele crer não ficará confundido\"."
-            },
-            {
-              "verse": "12",
-              "text": "Portanto, não importa a diferença entre judeu e grego; todos têm o mesmo Senhor, que é generoso para com todos os que o invocam."
-            },
-            {
-              "verse": "13",
-              "text": "De fato, todo aquele que invocar o Nome do Senhor será salvo."
-            },
-            {
-              "verse": "14",
-              "text": "Mas, como invocá-lo, sem antes crer nele? E como crer, sem antes ter ouvido falar dele? E como ouvir, sem alguém que pregue?"
-            },
-            {
-              "verse": "15",
-              "text": "E como pregar, sem ser enviado para isso? Assim é que está escrito: \"Quão belos são os pés dos que anunciam o bem\"."
-            },
-            {
-              "verse": "16",
-              "text": "Mas nem todos obedeceram à Boa-nova. Pois Isaías diz: \"Senhor, quem acreditou em nossa pregação?\""
-            },
-            {
-              "verse": "17",
-              "text": "Logo, a fé vem da pregação e a pregação se faz pela palavra de Cristo."
-            },
-            {
-              "verse": "18",
-              "text": "Então, eu pergunto: Será que eles não ouviram? Certamente que ouviram, pois \"a voz deles se espalhou por toda a terra, e as suas palavras chegaram aos confins do mundo\"."
+              "text": "Naquele dia, a raiz de Jessé se erguerá como um sinal entre os povos; hão de buscá-la as nações, e gloriosa será a sua morada."
             }
           ]
         },
@@ -88,13 +88,13 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 18(19A),2-3.4-5 (R. 5a)",
+      "reference": "Sl 71(72),1-2.7-8.12-13.17 (R. cf. 7)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Seu som ressoa e se espalha em toda terra."
+              "text": "Nos seus dias a justiça florirá e paz em abundância, para sempre."
             }
           ]
         },
@@ -102,7 +102,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Seu som ressoa e se espalha em toda terra."
+              "text": "Nos seus dias a justiça florirá e paz em abundância, para sempre."
             }
           ]
         },
@@ -110,7 +110,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Os céus proclamam a glória do Senhor, e o firmamento, a obra de suas mãos; o dia ao dia transmite esta mensagem, a noite à noite publica esta notícia."
+              "text": "Dai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres."
             }
           ]
         },
@@ -118,7 +118,23 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Não são discursos nem frases ou palavras, nem são vozes que possam ser ouvidas; seu som ressoa e se espalha em toda a terra, chega aos confins do universo a sua voz."
+              "text": "Nos seus dias a justiça florirá e grande paz, até que a lua perca o brilho! De mar a mar estenderá o seu domínio, e desde o rio até os confins de toda a terra!"
+            }
+          ]
+        },
+        {
+          "role": "versicle",
+          "segments": [
+            {
+              "text": "Libertará o indigente que suplica, e o pobre ao qual ninguém quer ajudar. Terá pena do indigente e do infeliz, e a vida dos humildes salvará."
+            }
+          ]
+        },
+        {
+          "role": "versicle",
+          "segments": [
+            {
+              "text": "Seja bendito o seu nome para sempre! E que dure como o sol sua memória! Todos os povos serão nele abençoados, todas as gentes cantarão o seu louvor!"
             }
           ]
         }
@@ -127,7 +143,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Mt 4,18-22",
+      "reference": "Lc 10,21-24",
       "lines": [
         {
           "role": "versicle",
@@ -141,7 +157,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Vinde após mim, disse o Senhor, e eu ensinarei a pescar gente."
+              "text": "Eis que virá o nosso Deus com poder e majestade. E ele há de iluminar os olhos dos seus servos."
             }
           ]
         },
@@ -149,7 +165,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo Mateus."
+              "text": "Proclamação do Evangelho de Jesus Cristo segundo Lucas."
             }
           ]
         },
@@ -165,27 +181,20 @@
           "role": "text",
           "segments": [
             {
-              "text": "Naquele tempo,"
-            },
-            {
-              "verse": "18",
-              "text": "quando Jesus andava à beira do mar da Galileia, viu dois irmãos: Simão, chamado Pedro, e seu irmão André. Estavam lançando a rede ao mar, pois eram pescadores."
-            },
-            {
-              "verse": "19",
-              "text": "Jesus disse a eles: \"Segui-me, e eu farei de vós pescadores de homens\"."
-            },
-            {
-              "verse": "20",
-              "text": "Eles, imediatamente deixaram as redes e o seguiram."
-            },
-            {
               "verse": "21",
-              "text": "Caminhando um pouco mais, Jesus viu outros dois irmãos: Tiago, filho de Zebedeu, e seu irmão João. Estavam na barca com seu pai Zebedeu consertando as redes. Jesus os chamou."
+              "text": "Naquele momento, Jesus exultou no Espírito Santo e disse: \"Eu te louvo, Pai, Senhor do céu e da terra, porque escondeste essas coisas aos sábios e inteligentes, e as revelaste aos pequeninos. Sim, Pai, porque assim foi do teu agrado."
             },
             {
               "verse": "22",
-              "text": "Eles, imediatamente deixaram a barca e o pai, e o seguiram."
+              "text": "Tudo me foi entregue pelo meu Pai. Ninguém conhece quem é o Filho, a não ser o Pai; e ninguém conhece quem é o Pai, a não ser o Filho e aquele a quem o Filho o quiser revelar\"."
+            },
+            {
+              "verse": "23",
+              "text": "Jesus voltou-se para os discípulos e disse-lhes em particular: \"Felizes os olhos que veem o que vós vedes!"
+            },
+            {
+              "verse": "24",
+              "text": "Pois eu vos digo que muitos profetas e reis quiseram ver o que estais vendo, e não puderam ver; quiseram ouvir o que estais ouvindo, e não puderam ouvir\"."
             }
           ]
         },
