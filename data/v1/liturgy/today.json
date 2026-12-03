@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T03:21:53-03:00",
+  "generatedAt": "2026-12-03T03:34:32-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-01",
-  "celebration": "1ª Semana do Advento",
-  "color": "roxo",
+  "date": "2026-12-03",
+  "celebration": "São Francisco Xavier, presbítero – Memória",
+  "color": "branco",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Is 11,1-10",
+      "reference": "Is 26,1-6",
       "lines": [
         {
           "role": "rubric",
@@ -23,47 +23,28 @@
           "role": "text",
           "segments": [
             {
-              "text": "Naqueles dias,"
-            },
-            {
               "verse": "1",
-              "text": "nascerá uma haste do tronco de Jessé e, a partir da raiz, surgirá o rebento de uma flor;"
+              "text": "Naquele dia, cantarão este canto em Judá: \"Uma cidade fortificada é a nossa segurança; o Senhor cercou-a de muros e antemuro."
             },
             {
               "verse": "2",
-              "text": "sobre ele repousará o espírito do Senhor: espírito de sabedoria e discernimento, espírito de conselho e fortaleza, espírito de ciência e temor de Deus;"
+              "text": "Abri as suas portas, para que entre um povo justo, cumpridor da palavra,"
             },
             {
               "verse": "3",
-              "text": "no temor do Senhor encontra ele seu prazer. Ele não julgará pelas aparências que vê nem decidirá somente por ouvir dizer;"
+              "text": "firme em seu propósito; e tu lhe conservarás a paz, porque confia em ti."
             },
             {
               "verse": "4",
-              "text": "mas trará justiça para os humildes e uma ordem justa para os homens pacíficos; fustigará a terra com a força da sua palavra e destruirá o mau com o sopro dos lábios."
+              "text": "Esperai no Senhor por todos os tempos, o Senhor é a rocha eterna."
             },
             {
               "verse": "5",
-              "text": "Cingirá a cintura com a correia da justiça e as costas com a faixa da fidelidade."
+              "text": "Ele derrubou os que habitam no alto, há de humilhar a cidade orgulhosa, deitando-a por terra, até fazê-la beijar o chão."
             },
             {
               "verse": "6",
-              "text": "O lobo e o cordeiro viverão juntos e o leopardo deitar-se-á ao lado do cabrito; o bezerro e o leão comerão juntos e até mesmo uma criança poderá tangê-los."
-            },
-            {
-              "verse": "7",
-              "text": "A vaca e o urso pastarão lado a lado, enquanto suas crias descansam juntas; o leão comerá palha como o boi;"
-            },
-            {
-              "verse": "8",
-              "text": "a criança de peito vai brincar em cima do buraco da cobra venenosa; e o menino desmamado não temerá pôr a mão na toca da serpente."
-            },
-            {
-              "verse": "9",
-              "text": "Não haverá danos nem mortes por todo o meu santo monte: a terra estará tão repleta do saber do Senhor quanto as águas que cobrem o mar."
-            },
-            {
-              "verse": "10",
-              "text": "Naquele dia, a raiz de Jessé se erguerá como um sinal entre os povos; hão de buscá-la as nações, e gloriosa será a sua morada."
+              "text": "Hão de pisá-la os pés, os pés dos pobres, as passadas dos humildes\"."
             }
           ]
         },
@@ -88,13 +69,13 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 71(72),1-2.7-8.12-13.17 (R. cf. 7)",
+      "reference": "Sl 117(118),1.8-9.19-21.25-27a (R. 26a)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Nos seus dias a justiça florirá e paz em abundância, para sempre."
+              "text": "Bendito é aquele que vem vindo em nome do Senhor!"
             }
           ]
         },
@@ -102,7 +83,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Nos seus dias a justiça florirá e paz em abundância, para sempre."
+              "text": "Bendito é aquele que vem vindo em nome do Senhor!"
             }
           ]
         },
@@ -110,7 +91,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Dai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres."
+              "text": "Dai graças ao Senhor, porque ele é bom! \"Eterna é a sua misericórdia!\" É melhor buscar refúgio no Senhor, do que pôr no ser humano a esperança; é melhor buscar refúgio no Senhor, do que contar com os poderosos deste mundo!\""
             }
           ]
         },
@@ -118,7 +99,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Nos seus dias a justiça florirá e grande paz, até que a lua perca o brilho! De mar a mar estenderá o seu domínio, e desde o rio até os confins de toda a terra!"
+              "text": "Abri-me vós, abri-me as portas da justiça; quero entrar para dar graças ao Senhor! \"Sim, esta é a porta do Senhor, por ela só os justos entrarão!\" Dou-vos graças, ó Senhor, porque me ouvistes e vos tornastes para mim o Salvador!"
             }
           ]
         },
@@ -126,15 +107,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Libertará o indigente que suplica, e o pobre ao qual ninguém quer ajudar. Terá pena do indigente e do infeliz, e a vida dos humildes salvará."
-            }
-          ]
-        },
-        {
-          "role": "versicle",
-          "segments": [
-            {
-              "text": "Seja bendito o seu nome para sempre! E que dure como o sol sua memória! Todos os povos serão nele abençoados, todas as gentes cantarão o seu louvor!"
+              "text": "Ó Senhor, dai-nos a vossa salvação, ó Senhor, dai-nos também prosperidade! Bendito seja, em nome do Senhor, aquele que em seus átrios vai entrando! Desta casa do Senhor vos bendizemos. Que o Senhor e nosso Deus nos ilumine!"
             }
           ]
         }
@@ -143,7 +116,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Lc 10,21-24",
+      "reference": "Mt 7,21.24-27",
       "lines": [
         {
           "role": "versicle",
@@ -157,7 +130,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Eis que virá o nosso Deus com poder e majestade. E ele há de iluminar os olhos dos seus servos."
+              "text": "Buscai o Senhor, vosso Deus, invocai-o enquanto está perto!"
             }
           ]
         },
@@ -165,7 +138,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo Lucas."
+              "text": "Proclamação do Evangelho de Jesus Cristo segundo Mateus."
             }
           ]
         },
@@ -181,20 +154,27 @@
           "role": "text",
           "segments": [
             {
+              "text": "Naquele tempo, disse Jesus aos seus discípulos:"
+            },
+            {
               "verse": "21",
-              "text": "Naquele momento, Jesus exultou no Espírito Santo e disse: \"Eu te louvo, Pai, Senhor do céu e da terra, porque escondeste essas coisas aos sábios e inteligentes, e as revelaste aos pequeninos. Sim, Pai, porque assim foi do teu agrado."
-            },
-            {
-              "verse": "22",
-              "text": "Tudo me foi entregue pelo meu Pai. Ninguém conhece quem é o Filho, a não ser o Pai; e ninguém conhece quem é o Pai, a não ser o Filho e aquele a quem o Filho o quiser revelar\"."
-            },
-            {
-              "verse": "23",
-              "text": "Jesus voltou-se para os discípulos e disse-lhes em particular: \"Felizes os olhos que veem o que vós vedes!"
+              "text": "\"Nem todo aquele que me diz: 'Senhor, Senhor', entrará no Reino dos Céus, mas o que põe em prática a vontade de meu Pai que está nos céus."
             },
             {
               "verse": "24",
-              "text": "Pois eu vos digo que muitos profetas e reis quiseram ver o que estais vendo, e não puderam ver; quiseram ouvir o que estais ouvindo, e não puderam ouvir\"."
+              "text": "Portanto, quem ouve estas minhas palavras e as põe em prática, é como um homem prudente, que construiu sua casa sobre a rocha."
+            },
+            {
+              "verse": "25",
+              "text": "Caiu a chuva, vieram as enchentes, os ventos deram contra a casa, mas a casa não caiu, porque estava construída sobre a rocha."
+            },
+            {
+              "verse": "26",
+              "text": "Por outro lado, quem ouve estas minhas palavras e não as põe em prática, é como um homem sem juízo, que construiu sua casa sobre a areia."
+            },
+            {
+              "verse": "27",
+              "text": "Caiu a chuva, vieram as enchentes, os ventos sopraram e deram contra a casa, e a casa caiu, e sua ruína foi completa!\""
             }
           ]
         },
