@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T12:20:30-03:00",
+  "generatedAt": "2026-12-06T03:14:42-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-05",
-  "celebration": "1ª Semana do Advento",
+  "date": "2026-12-06",
+  "celebration": "2º Domingo do Advento",
   "color": "roxo",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Is 30,19-21.23-26",
+      "reference": "Is 40,1-5.9-11",
       "lines": [
         {
           "role": "rubric",
@@ -23,35 +23,36 @@
           "role": "text",
           "segments": [
             {
-              "text": "Assim fala o Senhor, o Santo de Israel:"
+              "verse": "1",
+              "text": "\"Consolai o meu povo, consolai-o! – diz o vosso Deus –."
             },
             {
-              "verse": "19",
-              "text": "\"Povo de Sião, que habitas em Jerusalém, não terás motivo algum para chorar: ele se comoverá à voz do teu clamor; logo que te ouvir, ele atenderá."
+              "verse": "2",
+              "text": "Falai ao coração de Jerusalém e dizei em alta voz que sua servidão acabou e a expiação de suas culpas foi cumprida; ela recebeu das mãos do Senhor o dobro por todos os seus pecados\"."
             },
             {
-              "verse": "20",
-              "text": "O Senhor decerto dará a todos o pão da angústia e a água da aflição, não se apartará mais de ti o teu mestre; teus olhos poderão vê-lo"
+              "verse": "3",
+              "text": "Grita uma voz: \"Preparai no deserto o caminho do Senhor, aplainai na solidão a estrada de nosso Deus."
             },
             {
-              "verse": "21",
-              "text": "e teus ouvidos poderão ouvir a palavra de aviso atrás de ti: 'O caminho é este para todos, segui por ele', sem desviar-vos à direita ou à esquerda."
+              "verse": "4",
+              "text": "Nivelem-se todos os vales, rebaixem-se todos os montes e colinas; endireite-se o que é torto e alisem-se as asperezas:"
             },
             {
-              "verse": "23",
-              "text": "Ele te dará chuva para a semente que tiveres semeado na terra, e o fruto da terra será abundante e rico; nesse dia, o teu rebanho pastará em vastas pastagens,"
+              "verse": "5",
+              "text": "a glória do Senhor então se manifestará, e todos os homens verão juntamente o que a boca do Senhor falou."
             },
             {
-              "verse": "24",
-              "text": "teus bois e os animais que lavram a terra comerão forragem salgada, limpa com pá e peneira."
+              "verse": "9",
+              "text": "Sobe a um alto monte, tu, que trazes a boa-nova a Sião; levanta com força a tua voz, tu, que trazes a boa-nova a Jerusalém, ergue a voz, não temas; dize às cidades de Judá: 'Eis o vosso Deus,"
             },
             {
-              "verse": "25",
-              "text": "Haverá em toda montanha alta e em toda colina elevada arroios de água corrente, num dia em que muitos serão mortos com o desabamento de seus torreões."
+              "verse": "10",
+              "text": "eis que o Senhor Deus vem com poder, seu braço tudo domina: eis, com ele, sua conquista, eis à sua frente a vitória."
             },
             {
-              "verse": "26",
-              "text": "A lua brilhará como a luz do sol e o sol brilhará sete vezes mais, como a luz de sete dias, no dia em que o Senhor curar a ferida de seu povo e fizer sarar a lesão de sua chaga\"."
+              "verse": "11",
+              "text": "Como um pastor, ele apascenta o rebanho, reúne, com a força dos braços, os cordeiros e carrega-os ao colo; ele mesmo tange as ovelhas-mães'\"."
             }
           ]
         },
@@ -76,13 +77,13 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 146(147A),1-2.3-4.5-6 (R. Is 30,18)",
+      "reference": "Sl 84(85),9ab-10.11-12.13-14 (R. 8)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Felizes são aqueles, que esperam no Senhor!"
+              "text": "Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!"
             }
           ]
         },
@@ -90,7 +91,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Felizes são aqueles, que esperam no Senhor!"
+              "text": "Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!"
             }
           ]
         },
@@ -98,7 +99,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Louvai o Senhor Deus, porque ele é bom, cantai ao nosso Deus, porque é suave: ele é digno de louvor, ele o merece! O Senhor reconstruiu Jerusalém, e os dispersos de Israel juntou de novo."
+              "text": "Quero ouvir o que o Senhor irá falar: é a paz que ele vai anunciar; a paz para o seu povo e seus amigos, para os que voltam ao Senhor seu coração. Está perto a salvação dos que o temem, e a glória habitará em nossa terra."
             }
           ]
         },
@@ -106,7 +107,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "ele conforta os corações despedaçados, ele enfaixa suas feridas e as cura; fixa o número de todas as estrelas e chama a cada uma por seu nome."
+              "text": "A verdade e o amor se encontrarão, a justiça e a paz se abraçarão; da terra brotará a fidelidade, e a justiça olhará dos altos céus."
             }
           ]
         },
@@ -114,7 +115,67 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "É grande e onipotente o nosso Deus, seu saber não tem medida nem limites. O Senhor Deus é o amparo dos humildes, mas dobra até o chão os que são ímpios."
+              "text": "O Senhor nos dará tudo o que é bom, e a nossa terra nos dará suas colheitas; a justiça andará na sua frente e a salvação há de seguir os passos seus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "second",
+      "title": "Segunda Leitura",
+      "reference": "2Pd 3,8-14",
+      "lines": [
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Leitura da Segunda Carta de São Pedro."
+            }
+          ]
+        },
+        {
+          "role": "text",
+          "segments": [
+            {
+              "verse": "8",
+              "text": "Uma coisa vós não podeis desconhecer, caríssimos: para o Senhor, um dia é como mil anos e mil anos como um dia. 9 O Senhor não tarda a cumprir sua promessa, como pensam alguns, achando que demora. Ele está usando de paciência para convosco. Pois não deseja que alguém se perca. Ao contrário, quer que todos venham a converter-se."
+            },
+            {
+              "verse": "10",
+              "text": "O dia do Senhor chegará como um ladrão, e então os céus acabarão com barulho espantoso; os elementos, devorados pelas chamas, se dissolverão, e a terra será consumida com tudo o que nela se fez."
+            },
+            {
+              "verse": "11",
+              "text": "Se desse modo tudo se vai desintegrar, qual não deve ser o vosso empenho numa vida santa e piedosa,"
+            },
+            {
+              "verse": "12",
+              "text": "enquanto esperais com anseio a vinda do Dia de Deus, quando os céus em chama se vão derreter, e os elementos, consumidos pelo fogo, se fundirão?"
+            },
+            {
+              "verse": "13",
+              "text": "O que nós esperamos, de acordo com a sua promessa, são novos céus e uma nova terra, onde habitará a justiça."
+            },
+            {
+              "verse": "14",
+              "text": "Caríssimos, vivendo nesta esperança, esforçai-vos para que ele vos encontre numa vida pura e sem mancha e em paz."
+            }
+          ]
+        },
+        {
+          "role": "versicle",
+          "segments": [
+            {
+              "text": "Palavra do Senhor."
+            }
+          ]
+        },
+        {
+          "role": "response",
+          "segments": [
+            {
+              "text": "Graças a Deus."
             }
           ]
         }
@@ -123,7 +184,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Mt 9,35-10,1.6-8",
+      "reference": "Mc 1,1-8",
       "lines": [
         {
           "role": "versicle",
@@ -137,7 +198,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "É o Senhor nosso juiz e nosso Rei. O Senhor legislador nos salvará."
+              "text": "Preparai o caminho do Senhor; endireitai suas veredas. Toda a carne há de ver a salvação do nosso Deus."
             }
           ]
         },
@@ -145,7 +206,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo Mateus."
+              "text": "Proclamação do Evangelho de Jesus Cristo segundo Marcos."
             }
           ]
         },
@@ -161,35 +222,36 @@
           "role": "text",
           "segments": [
             {
-              "text": "Naquele tempo,"
+              "verse": "1",
+              "text": "Início do Evangelho de Jesus Cristo, Filho de Deus."
             },
             {
-              "verse": "35",
-              "text": "Jesus percorria todas as cidades e povoados, ensinando em suas sinagogas, pregando o Evangelho do Reino, e curando todo tipo de doença e enfermidade."
+              "verse": "2",
+              "text": "Está escrito no livro do profeta Isaías: \"Eis que envio meu mensageiro à tua frente, para preparar o teu caminho."
             },
             {
-              "verse": "36",
-              "text": "Vendo Jesus as multidões, compadeceu-se delas, porque estavam cansadas e abatidas, como ovelhas que não têm pastor. Então disse a seus discípulos:"
+              "verse": "3",
+              "text": "Esta é a voz daquele que grita no deserto: 'Preparai o caminho do Senhor, endireitai suas estradas!'\""
             },
             {
-              "verse": "37",
-              "text": "\"A Messe é grande, mas os trabalhadores são poucos."
+              "verse": "4",
+              "text": "Foi assim que João Batista apareceu no deserto, pregando um batismo de conversão para o perdão dos pecados."
             },
             {
-              "verse": "38",
-              "text": "Pedi pois ao dono da messe que envie trabalhadores para a sua colheita!\" 10,1 E, chamando os seus doze discípulos deu-lhes poder para expulsarem os espíritos maus e para curarem todo tipo de doença e enfermidade. Enviou-os com as seguintes recomendações:"
+              "verse": "5",
+              "text": "Toda a região da Judeia e todos os moradores de Jerusalém iam ao seu encontro. Confessavam os seus pecados e João os batizava no rio Jordão."
             },
             {
               "verse": "6",
-              "text": "\"Ide, antes, às ovelhas perdidas da casa de Israel!"
+              "text": "João se vestia com uma pele de camelo e comia gafanhotos e mel do campo."
             },
             {
               "verse": "7",
-              "text": "Em vosso caminho, anunciai: 'O Reino dos Céus está próximo'."
+              "text": "E pregava, dizendo: \"Depois de mim virá alguém mais forte do que eu. Eu nem sou digno de me abaixar para desamarrar suas sandálias."
             },
             {
               "verse": "8",
-              "text": "Curai os doentes, ressuscitai os mortos, purificai os leprosos, expulsai os demônios. De graça recebestes, de graça deveis dar!\""
+              "text": "Eu vos batizei com água, mas ele vos batizará com o Espírito Santo\"."
             }
           ]
         },
