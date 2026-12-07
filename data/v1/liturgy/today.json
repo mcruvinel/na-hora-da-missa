@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T03:14:42-03:00",
+  "generatedAt": "2026-12-07T03:23:14-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-06",
-  "celebration": "2º Domingo do Advento",
-  "color": "roxo",
+  "date": "2026-12-07",
+  "celebration": "Santo Ambrósio, bispo e doutor da Igreja",
+  "color": "branco",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Is 40,1-5.9-11",
+      "reference": "Is 35,1-10",
       "lines": [
         {
           "role": "rubric",
@@ -24,35 +24,43 @@
           "segments": [
             {
               "verse": "1",
-              "text": "\"Consolai o meu povo, consolai-o! – diz o vosso Deus –."
+              "text": "Alegre-se a terra que era deserta e intransitável, exulte a solidão e floresça como um lírio."
             },
             {
               "verse": "2",
-              "text": "Falai ao coração de Jerusalém e dizei em alta voz que sua servidão acabou e a expiação de suas culpas foi cumprida; ela recebeu das mãos do Senhor o dobro por todos os seus pecados\"."
+              "text": "Germine e exulte de alegria e louvores. Foi-lhe dada a glória do Líbano, o esplendor do Carmelo e de Saron; seus habitantes verão a glória do Senhor, a majestade do nosso Deus."
             },
             {
               "verse": "3",
-              "text": "Grita uma voz: \"Preparai no deserto o caminho do Senhor, aplainai na solidão a estrada de nosso Deus."
+              "text": "Fortalecei as mãos enfraquecidas e firmai os joelhos debilitados."
             },
             {
               "verse": "4",
-              "text": "Nivelem-se todos os vales, rebaixem-se todos os montes e colinas; endireite-se o que é torto e alisem-se as asperezas:"
+              "text": "Dizei às pessoas deprimidas: \"Criai ânimo, não tenhais medo! Vede, é vosso Deus, é a vingança que vem, é a recompensa de Deus; é ele que vem para vos salvar\"."
             },
             {
               "verse": "5",
-              "text": "a glória do Senhor então se manifestará, e todos os homens verão juntamente o que a boca do Senhor falou."
+              "text": "Então se abrirão os olhos dos cegos e se descerrarão os ouvidos dos surdos."
+            },
+            {
+              "verse": "6",
+              "text": "O coxo saltará como um cervo e se desatará a língua dos mudos, assim como brotarão águas no deserto e jorrarão torrentes no ermo."
+            },
+            {
+              "verse": "7",
+              "text": "A terra árida se transformará em lago, e a região sedenta, em fontes d'água; nas cavernas onde viviam dragões crescerá o caniço e o junco."
+            },
+            {
+              "verse": "8",
+              "text": "Ali haverá uma vereda e um caminho; o caminho se chamará estrada santa: por ela não passará o impuro; mas será uma estrada reta em que até os débeis não se perderão."
             },
             {
               "verse": "9",
-              "text": "Sobe a um alto monte, tu, que trazes a boa-nova a Sião; levanta com força a tua voz, tu, que trazes a boa-nova a Jerusalém, ergue a voz, não temas; dize às cidades de Judá: 'Eis o vosso Deus,"
+              "text": "Ali não existem leões, não andam por ela animais de predadores, nem mesmo aparecem lá; os que forem libertados, poderão percorrê-la,"
             },
             {
               "verse": "10",
-              "text": "eis que o Senhor Deus vem com poder, seu braço tudo domina: eis, com ele, sua conquista, eis à sua frente a vitória."
-            },
-            {
-              "verse": "11",
-              "text": "Como um pastor, ele apascenta o rebanho, reúne, com a força dos braços, os cordeiros e carrega-os ao colo; ele mesmo tange as ovelhas-mães'\"."
+              "text": "os que o Senhor salvou, voltarão para casa. Eles virão a Sião cantando louvores, com infinita alegria brilhando em seus rostos: cheios de gozo e contentamento, não mais conhecerão a dor e o pranto\"."
             }
           ]
         },
@@ -77,13 +85,13 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 84(85),9ab-10.11-12.13-14 (R. 8)",
+      "reference": "Sl 84(85),9ab-10.11-12.13-14 (R. Is 35,4d)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!"
+              "text": "Eis que vem o nosso Deus! Ele vem para salvar."
             }
           ]
         },
@@ -91,7 +99,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!"
+              "text": "Eis que vem o nosso Deus! Ele vem para salvar."
             }
           ]
         },
@@ -122,69 +130,9 @@
       ]
     },
     {
-      "kind": "second",
-      "title": "Segunda Leitura",
-      "reference": "2Pd 3,8-14",
-      "lines": [
-        {
-          "role": "rubric",
-          "segments": [
-            {
-              "text": "Leitura da Segunda Carta de São Pedro."
-            }
-          ]
-        },
-        {
-          "role": "text",
-          "segments": [
-            {
-              "verse": "8",
-              "text": "Uma coisa vós não podeis desconhecer, caríssimos: para o Senhor, um dia é como mil anos e mil anos como um dia. 9 O Senhor não tarda a cumprir sua promessa, como pensam alguns, achando que demora. Ele está usando de paciência para convosco. Pois não deseja que alguém se perca. Ao contrário, quer que todos venham a converter-se."
-            },
-            {
-              "verse": "10",
-              "text": "O dia do Senhor chegará como um ladrão, e então os céus acabarão com barulho espantoso; os elementos, devorados pelas chamas, se dissolverão, e a terra será consumida com tudo o que nela se fez."
-            },
-            {
-              "verse": "11",
-              "text": "Se desse modo tudo se vai desintegrar, qual não deve ser o vosso empenho numa vida santa e piedosa,"
-            },
-            {
-              "verse": "12",
-              "text": "enquanto esperais com anseio a vinda do Dia de Deus, quando os céus em chama se vão derreter, e os elementos, consumidos pelo fogo, se fundirão?"
-            },
-            {
-              "verse": "13",
-              "text": "O que nós esperamos, de acordo com a sua promessa, são novos céus e uma nova terra, onde habitará a justiça."
-            },
-            {
-              "verse": "14",
-              "text": "Caríssimos, vivendo nesta esperança, esforçai-vos para que ele vos encontre numa vida pura e sem mancha e em paz."
-            }
-          ]
-        },
-        {
-          "role": "versicle",
-          "segments": [
-            {
-              "text": "Palavra do Senhor."
-            }
-          ]
-        },
-        {
-          "role": "response",
-          "segments": [
-            {
-              "text": "Graças a Deus."
-            }
-          ]
-        }
-      ]
-    },
-    {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Mc 1,1-8",
+      "reference": "Lc 5,17-26",
       "lines": [
         {
           "role": "versicle",
@@ -198,7 +146,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Preparai o caminho do Senhor; endireitai suas veredas. Toda a carne há de ver a salvação do nosso Deus."
+              "text": "Eis que o rei há de vir, Senhor da terra, ele mesmo de nós afastará o jugo do nosso cativeiro."
             }
           ]
         },
@@ -206,7 +154,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo Marcos."
+              "text": "Proclamação do Evangelho de Jesus Cristo segundo Lucas."
             }
           ]
         },
@@ -222,36 +170,44 @@
           "role": "text",
           "segments": [
             {
-              "verse": "1",
-              "text": "Início do Evangelho de Jesus Cristo, Filho de Deus."
+              "verse": "17",
+              "text": "Um dia Jesus estava ensinando. E à sua volta estavam sentados fariseus e doutores da Lei, vindos de todas as aldeias da Galileia, da Judeia e de Jerusalém. E a virtude do Senhor o levava a curar."
             },
             {
-              "verse": "2",
-              "text": "Está escrito no livro do profeta Isaías: \"Eis que envio meu mensageiro à tua frente, para preparar o teu caminho."
+              "verse": "18",
+              "text": "Uns homens traziam um paralítico num leito e procuravam fazê-lo entrar para apresentá-lo."
             },
             {
-              "verse": "3",
-              "text": "Esta é a voz daquele que grita no deserto: 'Preparai o caminho do Senhor, endireitai suas estradas!'\""
+              "verse": "19",
+              "text": "Mas, não achando por onde introduzi-lo, devido à multidão, subiram ao telhado e por entre as telhas o desceram com o leito no meio da assembleia diante de Jesus."
             },
             {
-              "verse": "4",
-              "text": "Foi assim que João Batista apareceu no deserto, pregando um batismo de conversão para o perdão dos pecados."
+              "verse": "20",
+              "text": "Vendo-lhes a fé, ele disse: \"Homem, teus pecados estão perdoados\"."
             },
             {
-              "verse": "5",
-              "text": "Toda a região da Judeia e todos os moradores de Jerusalém iam ao seu encontro. Confessavam os seus pecados e João os batizava no rio Jordão."
+              "verse": "21",
+              "text": "Os escribas e fariseus começaram a murmurar, dizendo: \"Quem é este que assim blasfema? Quem pode perdoar os pecados senão Deus?"
             },
             {
-              "verse": "6",
-              "text": "João se vestia com uma pele de camelo e comia gafanhotos e mel do campo."
+              "verse": "22",
+              "text": "Conhecendo-lhes os pensamentos, Jesus respondeu, dizendo: \"Por que murmurais em vossos corações?"
             },
             {
-              "verse": "7",
-              "text": "E pregava, dizendo: \"Depois de mim virá alguém mais forte do que eu. Eu nem sou digno de me abaixar para desamarrar suas sandálias."
+              "verse": "23",
+              "text": "O que é mais fácil dizer: 'teus pecados estão perdoados', ou dizer: 'levanta-te e anda'?"
             },
             {
-              "verse": "8",
-              "text": "Eu vos batizei com água, mas ele vos batizará com o Espírito Santo\"."
+              "verse": "24",
+              "text": "Pois, para que saibais que o Filho do homem tem na terra poder de perdoar os pecados - disse ao paralítico - eu te digo: levanta-te, pega o leito e vai para casa' \"."
+            },
+            {
+              "verse": "25",
+              "text": "Imediatamente, diante deles, ele se levantou, tomou o leito e foi para casa, louvando a Deus."
+            },
+            {
+              "verse": "26",
+              "text": "Todos ficaram fora de si, glorificavam a Deus e cheios de temor diziam: \"Hoje vimos coisas maravilhosas!\""
             }
           ]
         },
