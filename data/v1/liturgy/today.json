@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T03:18:35-03:00",
+  "generatedAt": "2026-12-10T03:19:37-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "celebration": "2ª Semana do Advento",
   "color": "roxo",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Is 40,25-31",
+      "reference": "Is 41,13-20",
       "lines": [
         {
           "role": "rubric",
@@ -23,32 +23,36 @@
           "role": "text",
           "segments": [
             {
-              "verse": "25",
-              "text": "\"Com quem haveis de me comparar, e a quem seria eu igual?\" - fala o Santo."
+              "verse": "13",
+              "text": "Eu sou o Senhor, teu Deus, que te tomo pela mão e te digo: \"Não temas; eu te ajudarei\"."
             },
             {
-              "verse": "26",
-              "text": "Levantai os olhos para o alto e vede: Quem criou tudo isto? - Aquele que expressa em números o exército das estrelas e a cada uma chama pelo nome: tal é a grandeza e força e poder de Deus que nenhuma delas falta à chamada."
+              "verse": "14",
+              "text": "Não tenhas medo, Jacó, pobre verme, não temais, homens de Israel. Eu vos ajudarei, diz o Senhor e Salvador, o Santo de Israel."
             },
             {
-              "verse": "27",
-              "text": "Então, por que dizes, Jacó, e por que falas, Israel: \"Minha vida ocultou-se da vista do Senhor e meu julgamento escapa ao do meu Deus?\""
+              "verse": "15",
+              "text": "Eis que te transformei num carro novo de triturar, guarnecido de dentes de serra. Hás de triturar e despedaçar os montes, e reduzirás as colinas a poeira."
             },
             {
-              "verse": "28",
-              "text": "Acaso ignoras, ou não ouviste? O Senhor é o Deus eterno que criou os confins da terra; ele não falha nem se cansa, insondável é sua sabedoria;"
+              "verse": "16",
+              "text": "Ao expô-los ao vento, o vento os levará e o temporal os dispersará; exultarás no Senhor e te alegrarás no Santo de Israel."
             },
             {
-              "verse": "29",
-              "text": "ele dá coragem ao desvalido e aumenta o vigor do mais fraco."
+              "verse": "17",
+              "text": "Pobres e necessitados procuram água, mas não há, estão com a língua seca de sede. Eu, o Senhor, os atenderei, eu, Deus de Israel, não os abandonarei."
             },
             {
-              "verse": "30",
-              "text": "Cansam-se as crianças e param, os jovens tropeçam e caem,"
+              "verse": "18",
+              "text": "Farei nascer rios nas colinas escalvadas e fontes no meio dos vales; transformarei o deserto em lagos e a terra seca em nascentes d'água."
             },
             {
-              "verse": "31",
-              "text": "mas os que esperam no Senhor renovam suas forças, criam asas como as águias, correm sem se cansar, caminham sem parar."
+              "verse": "19",
+              "text": "Plantarei no deserto o cedro, a acácia e a murta e a oliveira; crescerão no ermo o pinheiro, o olmo e o cipreste juntamente,"
+            },
+            {
+              "verse": "20",
+              "text": "para que os homens vejam e saibam, considerem e compreendam que a mão do Senhor fez essas"
             }
           ]
         },
@@ -73,13 +77,13 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 102(103),1-2.3-4.8.10 (R. 1a)",
+      "reference": "Sl 144(145),1.9.10-11.12-13ab (R. 8)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Bendize, ó minha alma ao Senhor."
+              "text": "Misericórdia e piedade é o Senhor! Ele é amor, é paciência, é compaixão."
             }
           ]
         },
@@ -87,7 +91,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Bendize, ó minha alma ao Senhor."
+              "text": "Misericórdia e piedade é o Senhor! Ele é amor, é paciência, é compaixão."
             }
           ]
         },
@@ -95,7 +99,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome! Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!"
+              "text": "Ó meu Deus, quero exaltar-os, ó meu Rei, e bendizer o vosso nome pelos séculos. O Senhor é muito bom para com todos, sua ternura abraça toda criatura."
             }
           ]
         },
@@ -103,7 +107,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Pois ele te perdoa toda culpa, e cura toda a tua enfermidade; da sepultura ele salva a tua vida e te cerca de carinho e compaixão;"
+              "text": "Que vossas obras, ó Senhor, vos glorifiquem, e os vossos santos com louvores vos bendigam! Narrem a glória e o esplendor do vosso reino e saibam proclamar vosso poder!"
             }
           ]
         },
@@ -111,7 +115,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "O Senhor é indulgente, é favorável, é paciente, é bondoso e compassivo. Não nos trata como exigem nossas faltas, nem nos pune em proporção às nossas culpas."
+              "text": "Para espalhar vossos prodígios entre os homens e o fulgor de vosso reino esplendoroso. O vosso reino é um reino para sempre, vosso poder, de geração em geração."
             }
           ]
         }
@@ -120,7 +124,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Mt 11,28-30",
+      "reference": "Mt 11,11-15",
       "lines": [
         {
           "role": "versicle",
@@ -134,7 +138,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Eis que o Senhor há de vir, a fim de salvar o seu povo; felizes são todos aqueles que estão prontos para ir-lhe ao encontro."
+              "text": "Que os céus, lá do alto, derramem o orvalho, que chova das nuvens o Justo esperado, que a terra se abra e germine o Senhor!"
             }
           ]
         },
@@ -158,19 +162,27 @@
           "role": "text",
           "segments": [
             {
-              "text": "Naquele tempo, tomou Jesus a palavra e disse:"
+              "text": "Naquele tempo, disse Jesus à multidão:"
             },
             {
-              "verse": "28",
-              "text": "\"Vinde a mim todos vós que estais cansados e fatigados sob o peso dos vossos fardos, e eu vos darei descanso."
+              "verse": "11",
+              "text": "Em verdade eu vos digo, de todos os homens que já nasceram, nenhum é maior do que João Batista. No entanto, o menor no Reino dos Céus é maior do que ele."
             },
             {
-              "verse": "29",
-              "text": "Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e vós encontrareis descanso."
+              "verse": "12",
+              "text": "Desde os dias de João Batista até agora, o Reino dos Céus sofre violência, e são os violentos que o conquistam."
             },
             {
-              "verse": "30",
-              "text": "Pois o meu jugo é suave e o meu fardo é leve\"."
+              "verse": "13",
+              "text": "Com efeito, todos os profetas e a Lei profetizaram até João."
+            },
+            {
+              "verse": "14",
+              "text": "E se quereis aceitar, ele é o Elias que há de vir."
+            },
+            {
+              "verse": "15",
+              "text": "Quem tem ouvidos, ouça\"."
             }
           ]
         },
