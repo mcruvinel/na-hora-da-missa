@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T03:18:57-03:00",
+  "generatedAt": "2026-12-12T03:17:02-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-11",
-  "celebration": "2ª Semana do Advento",
-  "color": "roxo",
+  "date": "2026-12-12",
+  "celebration": "Bem-aventurada Virgem Maria de Guadalupe, Padroeira principal da América – Festa",
+  "color": "branco",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Is 48,17-19",
+      "reference": "Gl 4,4-7",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura do Livro do Profeta Isaías."
+              "text": "Leitura da Carta de São Paulo aos Gálatas."
             }
           ]
         },
@@ -23,16 +23,23 @@
           "role": "text",
           "segments": [
             {
-              "verse": "17",
-              "text": "Isto diz o Senhor, o teu libertador, o Santo de Israel: \"Eu, o Senhor teu Deus, te ensino coisas úteis, te conduzo pelo caminho em que andas."
+              "text": "Irmãos,"
             },
             {
-              "verse": "18",
-              "text": "Ah, se tivesses observado os meus mandamentos! Tua paz teria sido como um rio e tua justiça como as ondas do mar;"
+              "verse": "4",
+              "text": "quando se completou o tempo previsto, Deus enviou o seu Filho, nascido de uma mulher, nascido sujeito à Lei,"
             },
             {
-              "verse": "19",
-              "text": "tua descendência seria como a areia do mar e os filhos do teu ventre como os grãos de areia; este nome não teria desaparecido nem teria sido cancelado de minha presença\"."
+              "verse": "5",
+              "text": "a fim de resgatar os que eram sujeitos à Lei e para que todos recebêssemos a filiação adotiva."
+            },
+            {
+              "verse": "6",
+              "text": "E porque sois filhos, Deus enviou aos nossos corações o Espírito do seu Filho, que clama: Abá - ó Pai!"
+            },
+            {
+              "verse": "7",
+              "text": "Assim já não és mais escravo, mas filho; e se és filho, és também herdeiro: tudo isso, por graça de Deus."
             }
           ]
         },
@@ -57,13 +64,13 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 1,1-2.3.4 e 6 (R. cf. Jo 8,12)",
+      "reference": "Sl 95(96),1-2a.2b-3.10 (R. 3a)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Senhor, quem vos seguir, terá a luz da vida."
+              "text": "Manifestai a sua glória entre as nações."
             }
           ]
         },
@@ -71,7 +78,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Senhor, quem vos seguir, terá a luz da vida."
+              "text": "Manifestai a sua glória entre as nações."
             }
           ]
         },
@@ -79,7 +86,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Feliz é todo aquele que não anda conforme os conselhos dos perversos; que não entra no caminho dos malvados, nem junto aos zombadores vai sentar-se; mas encontra seu prazer na lei de Deus a medita, dia e noite, sem cessar."
+              "text": "Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu santo nome!"
             }
           ]
         },
@@ -87,7 +94,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Eis que ele é semelhante a uma árvore, que à beira da torrente está plantada; ela sempre dá seus frutos a seu tempo, e jamais as suas folhas vão murchar. Eis que tudo o que ele faz vai prosperar."
+              "text": "Dia após dia anunciai sua salvação, manifestai a sua glória entre as nações, e entre os povos do universo seus prodígios!"
             }
           ]
         },
@@ -95,7 +102,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Mas bem outra é a sorte dos perversos. Ao contrário, são iguais à palha seca espalhada e dispersada pelo vento. Pois Deus vigia o caminho dos eleitos, mas a estrada dos malvados leva à morte."
+              "text": "Publicai entre as nações: \"Reina o Senhor! Ele firmou o universo inabalável, e os povos ele julga com justiça\"."
             }
           ]
         }
@@ -104,7 +111,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Mt 11,16-19",
+      "reference": "Lc 1,39-47",
       "lines": [
         {
           "role": "versicle",
@@ -118,7 +125,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "O Senhor há de vir, acorrei-lhe ao encontro; é o Príncipe da paz."
+              "text": "Maria, alegra-te, ó cheia de graça, o Senhor é contigo; és bendita entre todas as mulheres da terra!"
             }
           ]
         },
@@ -126,7 +133,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo Mateus."
+              "text": "Proclamação do Evangelho de Jesus Cristo segundo Lucas."
             }
           ]
         },
@@ -142,23 +149,40 @@
           "role": "text",
           "segments": [
             {
-              "text": "Naquele tempo, disse Jesus às multidões:"
+              "verse": "39",
+              "text": "Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judéia."
             },
             {
-              "verse": "16",
-              "text": "\"Com quem vou comparar esta geração? São como crianças sentadas nas praças, que gritam para os colegas, dizendo:"
+              "verse": "40",
+              "text": "Entrou na casa de Zacarias e cumprimentou Isabel."
             },
             {
-              "verse": "17",
-              "text": "'Tocamos flauta e vós não dançastes. Entoamos lamentações e vós não batestes no peito!'"
+              "verse": "41",
+              "text": "Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo."
             },
             {
-              "verse": "18",
-              "text": "Veio João, que não come nem bebe, e dizem: 'Ele está com um demônio'."
+              "verse": "42",
+              "text": "Com um grande grito, exclamou: \"Bendita és tu entre as mulheres e bendito é o fruto do teu ventre!"
             },
             {
-              "verse": "19",
-              "text": "Veio o Filho do Homem, que come e bebe, e dizem: 'É um comilão e beberrão, amigo de cobradores de impostos e de pecadores'. Mas a sabedoria foi reconhecida com base em suas obras\"."
+              "verse": "43",
+              "text": "Como posso merecer que a mãe do meu Senhor me venha visitar?"
+            },
+            {
+              "verse": "44",
+              "text": "Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre."
+            },
+            {
+              "verse": "45",
+              "text": "Bem-aventurada aquela que acreditou, porque será cumprido, o que o Senhor lhe prometeu\"."
+            },
+            {
+              "verse": "46",
+              "text": "Então Maria disse: \"A minha alma engrandece o Senhor,"
+            },
+            {
+              "verse": "47",
+              "text": "e se alegrou o meu espírito em Deus, meu Salvador\"."
             }
           ]
         },
