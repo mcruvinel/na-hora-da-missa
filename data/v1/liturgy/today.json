@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T03:17:02-03:00",
+  "generatedAt": "2026-12-13T03:16:54-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-12",
-  "celebration": "Bem-aventurada Virgem Maria de Guadalupe, Padroeira principal da América – Festa",
-  "color": "branco",
+  "date": "2026-12-13",
+  "celebration": "3º Domingo do Advento",
+  "color": "rosa",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Gl 4,4-7",
+      "reference": "Is 61,1-2a.10-11",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura da Carta de São Paulo aos Gálatas."
+              "text": "Leitura do Livro do Profeta Isaías."
             }
           ]
         },
@@ -23,23 +23,20 @@
           "role": "text",
           "segments": [
             {
-              "text": "Irmãos,"
+              "verse": "1",
+              "text": "O espírito do Senhor Deus está sobre mim, porque o Senhor me ungiu; enviou-me para dar a boa-nova aos humildes, curar as feridas da alma, pregar a redenção para os cativos e a liberdade para os que estão presos;"
             },
             {
-              "verse": "4",
-              "text": "quando se completou o tempo previsto, Deus enviou o seu Filho, nascido de uma mulher, nascido sujeito à Lei,"
+              "verse": "2a",
+              "text": "para proclamar o tempo da graça do Senhor."
             },
             {
-              "verse": "5",
-              "text": "a fim de resgatar os que eram sujeitos à Lei e para que todos recebêssemos a filiação adotiva."
+              "verse": "10",
+              "text": "Exulto de alegria no Senhor e minh'alma regozija-se em meu Deus; ele me vestiu com as vestes da salvação, envolveu-me com o manto da justiça e adornou-me como um noivo com sua coroa, ou uma noiva com suas joias."
             },
             {
-              "verse": "6",
-              "text": "E porque sois filhos, Deus enviou aos nossos corações o Espírito do seu Filho, que clama: Abá - ó Pai!"
-            },
-            {
-              "verse": "7",
-              "text": "Assim já não és mais escravo, mas filho; e se és filho, és também herdeiro: tudo isso, por graça de Deus."
+              "verse": "11",
+              "text": "Assim como a terra faz brotar a planta e o jardim faz germinar a semente, assim o Senhor Deus fará germinar a justiça e a sua glória diante de todas as nações."
             }
           ]
         },
@@ -63,14 +60,14 @@
     },
     {
       "kind": "psalm",
-      "title": "Responsório",
-      "reference": "Sl 95(96),1-2a.2b-3.10 (R. 3a)",
+      "title": "Responsório Lc 1,46-48.49-50.53-54",
+      "reference": "Lc 1,46-48.49-50.53-54 (R. Is 61,10b)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Manifestai a sua glória entre as nações."
+              "text": "A minh'alma se alegra no meu Deus."
             }
           ]
         },
@@ -78,7 +75,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Manifestai a sua glória entre as nações."
+              "text": "A minh'alma se alegra no meu Deus."
             }
           ]
         },
@@ -86,7 +83,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu santo nome!"
+              "text": "A minha alma engrandece ao Senhor, e se alegrou o meu espírito em Deus, meu Salvador, pois, ele viu a pequenez de sua serva, desde agora as gerações hão de chamar-me de bendita."
             }
           ]
         },
@@ -94,7 +91,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Dia após dia anunciai sua salvação, manifestai a sua glória entre as nações, e entre os povos do universo seus prodígios!"
+              "text": "O Poderoso fez por mim maravilhas, e Santo é o seu nome! Seu amor, de geração em geração, chega a todos os que o respeitam."
             }
           ]
         },
@@ -102,7 +99,82 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Publicai entre as nações: \"Reina o Senhor! Ele firmou o universo inabalável, e os povos ele julga com justiça\"."
+              "text": "De bens saciou os famintos, e despediu, sem nada os ricos. Acolheu Israel, seu servidor, fiel ao seu amor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "second",
+      "title": "Segunda Leitura",
+      "reference": "1Ts 5,16-24",
+      "lines": [
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses."
+            }
+          ]
+        },
+        {
+          "role": "text",
+          "segments": [
+            {
+              "text": "Irmãos:"
+            },
+            {
+              "verse": "16",
+              "text": "Estai sempre alegres!"
+            },
+            {
+              "verse": "17",
+              "text": "Rezai sem cessar."
+            },
+            {
+              "verse": "18",
+              "text": "Dai graças em todas as circunstâncias, porque essa é a vosso respeito a vontade de Deus em Jesus Cristo."
+            },
+            {
+              "verse": "19",
+              "text": "Não apagueis o espírito!"
+            },
+            {
+              "verse": "20",
+              "text": "Não desprezeis as profecias,"
+            },
+            {
+              "verse": "21",
+              "text": "mas examinai tudo e guardai o que for bom."
+            },
+            {
+              "verse": "22",
+              "text": "Afastai-vos de toda espécie de maldade!"
+            },
+            {
+              "verse": "23",
+              "text": "Que o próprio Deus da paz vos santifique totalmente, e que tudo aquilo que sois – espírito, alma, corpo – seja conservado sem mancha alguma para a vinda de nosso Senhor Jesus Cristo!"
+            },
+            {
+              "verse": "24",
+              "text": "Aquele que vos chamou é fiel; ele mesmo realizará isso."
+            }
+          ]
+        },
+        {
+          "role": "versicle",
+          "segments": [
+            {
+              "text": "Palavra do Senhor."
+            }
+          ]
+        },
+        {
+          "role": "response",
+          "segments": [
+            {
+              "text": "Graças a Deus."
             }
           ]
         }
@@ -111,7 +183,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Lc 1,39-47",
+      "reference": "Jo 1,6-8.19-28",
       "lines": [
         {
           "role": "versicle",
@@ -125,7 +197,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Maria, alegra-te, ó cheia de graça, o Senhor é contigo; és bendita entre todas as mulheres da terra!"
+              "text": "O Espírito do Senhor sobre mim fez a sua unção, enviou-me aos empobrecidos a fazer feliz proclamação."
             }
           ]
         },
@@ -133,7 +205,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo Lucas."
+              "text": "Proclamação do Evangelho de Jesus Cristo segundo João."
             }
           ]
         },
@@ -149,40 +221,56 @@
           "role": "text",
           "segments": [
             {
-              "verse": "39",
-              "text": "Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judéia."
+              "verse": "6",
+              "text": "Surgiu um homem enviado por Deus; Seu nome era João."
             },
             {
-              "verse": "40",
-              "text": "Entrou na casa de Zacarias e cumprimentou Isabel."
+              "verse": "7",
+              "text": "Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele."
             },
             {
-              "verse": "41",
-              "text": "Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo."
+              "verse": "8",
+              "text": "Ele não era a luz, mas veio para dar testemunho da luz."
             },
             {
-              "verse": "42",
-              "text": "Com um grande grito, exclamou: \"Bendita és tu entre as mulheres e bendito é o fruto do teu ventre!"
+              "verse": "19",
+              "text": "Este foi o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas para perguntar: \"Quem és tu?\""
             },
             {
-              "verse": "43",
-              "text": "Como posso merecer que a mãe do meu Senhor me venha visitar?"
+              "verse": "20",
+              "text": "João confessou e não negou. Confessou: \"Eu não sou o Messias\"."
             },
             {
-              "verse": "44",
-              "text": "Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre."
+              "verse": "21",
+              "text": "Eles perguntaram: \"Quem és, então? És tu Elias?\" João respondeu: \"Não sou\". Eles perguntaram: \"És o Profeta?\" Ele respondeu: \"Não\"."
             },
             {
-              "verse": "45",
-              "text": "Bem-aventurada aquela que acreditou, porque será cumprido, o que o Senhor lhe prometeu\"."
+              "verse": "22",
+              "text": "Perguntaram então: \"Quem és, afinal? Temos que levar uma resposta para aqueles que nos enviaram. O que dizes de ti mesmo?\""
             },
             {
-              "verse": "46",
-              "text": "Então Maria disse: \"A minha alma engrandece o Senhor,"
+              "verse": "23",
+              "text": "João declarou: \"Eu sou a voz que grita no deserto: 'Aplainai o caminho do Senhor'\" – conforme disse o profeta Isaías."
             },
             {
-              "verse": "47",
-              "text": "e se alegrou o meu espírito em Deus, meu Salvador\"."
+              "verse": "24",
+              "text": "Ora, os que tinham sido enviados pertenciam aos fariseus"
+            },
+            {
+              "verse": "25",
+              "text": "e perguntaram: \"Por que então andas batizando, se não és o Messias, nem Elias, nem o Profeta?\""
+            },
+            {
+              "verse": "26",
+              "text": "João respondeu: \"Eu batizo com água; mas no meio de vós está aquele que vós não conheceis,"
+            },
+            {
+              "verse": "27",
+              "text": "e que vem depois de mim. Eu não mereço desamarrar a correia de suas sandálias\"."
+            },
+            {
+              "verse": "28",
+              "text": "Isso aconteceu em Betânia além do Jordão, onde João estava batizando."
             }
           ]
         },
