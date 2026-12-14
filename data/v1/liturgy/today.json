@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T03:16:54-03:00",
+  "generatedAt": "2026-12-14T03:26:09-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-13",
-  "celebration": "3º Domingo do Advento",
-  "color": "rosa",
+  "date": "2026-12-14",
+  "celebration": "São João da Cruz, presbítero e doutor da Igreja – Memória",
+  "color": "branco",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Is 61,1-2a.10-11",
+      "reference": "Nm 24,2-7.15-17a",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura do Livro do Profeta Isaías."
+              "text": "Leitura do Livro dos Números."
             }
           ]
         },
@@ -23,20 +23,43 @@
           "role": "text",
           "segments": [
             {
-              "verse": "1",
-              "text": "O espírito do Senhor Deus está sobre mim, porque o Senhor me ungiu; enviou-me para dar a boa-nova aos humildes, curar as feridas da alma, pregar a redenção para os cativos e a liberdade para os que estão presos;"
+              "text": "Naqueles dias,"
             },
             {
-              "verse": "2a",
-              "text": "para proclamar o tempo da graça do Senhor."
+              "verse": "2",
+              "text": "Balaão levantou os olhos e viu Israel acampado por tribos. O espírito de Deus veio sobre ele,"
             },
             {
-              "verse": "10",
-              "text": "Exulto de alegria no Senhor e minh'alma regozija-se em meu Deus; ele me vestiu com as vestes da salvação, envolveu-me com o manto da justiça e adornou-me como um noivo com sua coroa, ou uma noiva com suas joias."
+              "verse": "3",
+              "text": "e Balaão pronunciou seu poema: \"Oráculo de Balaão, filho de Beor, oráculo do homem que tem os olhos abertos;"
             },
             {
-              "verse": "11",
-              "text": "Assim como a terra faz brotar a planta e o jardim faz germinar a semente, assim o Senhor Deus fará germinar a justiça e a sua glória diante de todas as nações."
+              "verse": "4",
+              "text": "oráculo daquele que ouve as palavras de Deus, que vê o que o Poderoso lhe faz ver, que cai, e seus olhos se abrem."
+            },
+            {
+              "verse": "5",
+              "text": "Como são belas as tuas tendas, ó Jacó, e as tuas moradas, ó Israel!"
+            },
+            {
+              "verse": "6",
+              "text": "Elas se estendem como vales, como jardins ao longo de um rio, como aloés que o Senhor plantou, como cedros junto das águas."
+            },
+            {
+              "verse": "7",
+              "text": "A água transborda de seus cântaros, e sua semente é ricamente regada. Seu rei é mais poderoso do que Agag, seu reino está em ascensão\"."
+            },
+            {
+              "verse": "15",
+              "text": "E Balaão continuou pronunciando o seu poema: \"Oráculo de Balaão, filho de Beor, oráculo do homem que tem os olhos abertos,"
+            },
+            {
+              "verse": "16",
+              "text": "oráculo daquele que ouve as palavras de Deus, e conhece os pensamentos do Altíssimo, que vê o que o Poderoso lhe faz ver, que cai, e seus olhos se abrem."
+            },
+            {
+              "verse": "17a",
+              "text": "Eu o vejo, mas não agora; e o contemplo, mas não de perto. Uma estrela sai de Jacó, e um cetro se levanta de Israel\"."
             }
           ]
         },
@@ -60,14 +83,14 @@
     },
     {
       "kind": "psalm",
-      "title": "Responsório Lc 1,46-48.49-50.53-54",
-      "reference": "Lc 1,46-48.49-50.53-54 (R. Is 61,10b)",
+      "title": "Responsório",
+      "reference": "Sl 24(25),4bc-5ab.6-7bc.8-9 (R. 4b)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "A minh'alma se alegra no meu Deus."
+              "text": "Fazei-me conhecer a vossa estrada, ó Senhor!"
             }
           ]
         },
@@ -75,7 +98,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "A minh'alma se alegra no meu Deus."
+              "text": "Fazei-me conhecer a vossa estrada, ó Senhor!"
             }
           ]
         },
@@ -83,7 +106,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "A minha alma engrandece ao Senhor, e se alegrou o meu espírito em Deus, meu Salvador, pois, ele viu a pequenez de sua serva, desde agora as gerações hão de chamar-me de bendita."
+              "text": "Mostrai-me, ó Senhor, vossos caminhos, e fazei-me conhecer a vossa estrada! Vossa verdade me oriente e me conduza, porque sois o Deus da minha salvação."
             }
           ]
         },
@@ -91,7 +114,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "O Poderoso fez por mim maravilhas, e Santo é o seu nome! Seu amor, de geração em geração, chega a todos os que o respeitam."
+              "text": "Recordai, Senhor meu Deus, vossa ternura e a vossa compaixão que são eternas! De mim lembrai-vos, porque sois misericórdia e sois bondade sem limites, ó Senhor!"
             }
           ]
         },
@@ -99,82 +122,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "De bens saciou os famintos, e despediu, sem nada os ricos. Acolheu Israel, seu servidor, fiel ao seu amor."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": "second",
-      "title": "Segunda Leitura",
-      "reference": "1Ts 5,16-24",
-      "lines": [
-        {
-          "role": "rubric",
-          "segments": [
-            {
-              "text": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses."
-            }
-          ]
-        },
-        {
-          "role": "text",
-          "segments": [
-            {
-              "text": "Irmãos:"
-            },
-            {
-              "verse": "16",
-              "text": "Estai sempre alegres!"
-            },
-            {
-              "verse": "17",
-              "text": "Rezai sem cessar."
-            },
-            {
-              "verse": "18",
-              "text": "Dai graças em todas as circunstâncias, porque essa é a vosso respeito a vontade de Deus em Jesus Cristo."
-            },
-            {
-              "verse": "19",
-              "text": "Não apagueis o espírito!"
-            },
-            {
-              "verse": "20",
-              "text": "Não desprezeis as profecias,"
-            },
-            {
-              "verse": "21",
-              "text": "mas examinai tudo e guardai o que for bom."
-            },
-            {
-              "verse": "22",
-              "text": "Afastai-vos de toda espécie de maldade!"
-            },
-            {
-              "verse": "23",
-              "text": "Que o próprio Deus da paz vos santifique totalmente, e que tudo aquilo que sois – espírito, alma, corpo – seja conservado sem mancha alguma para a vinda de nosso Senhor Jesus Cristo!"
-            },
-            {
-              "verse": "24",
-              "text": "Aquele que vos chamou é fiel; ele mesmo realizará isso."
-            }
-          ]
-        },
-        {
-          "role": "versicle",
-          "segments": [
-            {
-              "text": "Palavra do Senhor."
-            }
-          ]
-        },
-        {
-          "role": "response",
-          "segments": [
-            {
-              "text": "Graças a Deus."
+              "text": "O Senhor é piedade e retidão, e reconduz ao bom caminho os pecadores. Ele dirige os humildes na justiça, e aos pobres ele ensina o seu caminho."
             }
           ]
         }
@@ -183,7 +131,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Jo 1,6-8.19-28",
+      "reference": "Mt 21,23-27",
       "lines": [
         {
           "role": "versicle",
@@ -197,7 +145,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "O Espírito do Senhor sobre mim fez a sua unção, enviou-me aos empobrecidos a fazer feliz proclamação."
+              "text": "Mostrai-nos, ó Senhor, vossa bondade e a vossa salvação nos concedei!"
             }
           ]
         },
@@ -205,7 +153,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo João."
+              "text": "Proclamação do Evangelho de Jesus Cristo segundo Mateus."
             }
           ]
         },
@@ -221,56 +169,27 @@
           "role": "text",
           "segments": [
             {
-              "verse": "6",
-              "text": "Surgiu um homem enviado por Deus; Seu nome era João."
-            },
-            {
-              "verse": "7",
-              "text": "Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele."
-            },
-            {
-              "verse": "8",
-              "text": "Ele não era a luz, mas veio para dar testemunho da luz."
-            },
-            {
-              "verse": "19",
-              "text": "Este foi o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas para perguntar: \"Quem és tu?\""
-            },
-            {
-              "verse": "20",
-              "text": "João confessou e não negou. Confessou: \"Eu não sou o Messias\"."
-            },
-            {
-              "verse": "21",
-              "text": "Eles perguntaram: \"Quem és, então? És tu Elias?\" João respondeu: \"Não sou\". Eles perguntaram: \"És o Profeta?\" Ele respondeu: \"Não\"."
-            },
-            {
-              "verse": "22",
-              "text": "Perguntaram então: \"Quem és, afinal? Temos que levar uma resposta para aqueles que nos enviaram. O que dizes de ti mesmo?\""
+              "text": "Naquele tempo,"
             },
             {
               "verse": "23",
-              "text": "João declarou: \"Eu sou a voz que grita no deserto: 'Aplainai o caminho do Senhor'\" – conforme disse o profeta Isaías."
+              "text": "Jesus voltou ao Templo. Enquanto ensinava, os sumos sacerdotes e os anciãos do povo aproximaram-se dele e perguntaram: \"Com que autoridade fazes estas coisas? Quem te deu tal autoridade?\""
             },
             {
               "verse": "24",
-              "text": "Ora, os que tinham sido enviados pertenciam aos fariseus"
+              "text": "Jesus respondeu-lhes: \"Também eu vos farei uma pergunta. Se vós me responderdes, também eu vos direi com que autoridade faço estas coisas."
             },
             {
               "verse": "25",
-              "text": "e perguntaram: \"Por que então andas batizando, se não és o Messias, nem Elias, nem o Profeta?\""
+              "text": "Donde vinha o batismo de João? Do céu ou dos homens?\" Eles refletiam entre si: \"Se dissermos: 'Do céu', ele nos dirá: 'Por que não acreditastes nele?'"
             },
             {
               "verse": "26",
-              "text": "João respondeu: \"Eu batizo com água; mas no meio de vós está aquele que vós não conheceis,"
+              "text": "Se dissermos: 'Dos homens', temos medo do povo, pois todos têm João Batista na conta de profeta\"."
             },
             {
               "verse": "27",
-              "text": "e que vem depois de mim. Eu não mereço desamarrar a correia de suas sandálias\"."
-            },
-            {
-              "verse": "28",
-              "text": "Isso aconteceu em Betânia além do Jordão, onde João estava batizando."
+              "text": "Eles então responderam a Jesus: \"Não sabemos\". Ao que Jesus também respondeu: \"Eu também não vos direi com que autoridade faço estas coisas\"."
             }
           ]
         },
