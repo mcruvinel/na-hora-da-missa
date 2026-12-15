@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T03:26:09-03:00",
+  "generatedAt": "2026-12-15T03:19:02-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-14",
-  "celebration": "São João da Cruz, presbítero e doutor da Igreja – Memória",
-  "color": "branco",
+  "date": "2026-12-15",
+  "celebration": "3ª Semana do Advento",
+  "color": "roxo",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Nm 24,2-7.15-17a",
+      "reference": "Sf 3,1-2.9-13",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura do Livro dos Números."
+              "text": "Leitura da Profecia de Sofonias."
             }
           ]
         },
@@ -23,43 +23,35 @@
           "role": "text",
           "segments": [
             {
-              "text": "Naqueles dias,"
+              "text": "Assim fala o Senhor:"
+            },
+            {
+              "verse": "1",
+              "text": "\"Ai de ti, rebelde e desonrada, cidade desumana."
             },
             {
               "verse": "2",
-              "text": "Balaão levantou os olhos e viu Israel acampado por tribos. O espírito de Deus veio sobre ele,"
+              "text": "Ela não prestou ouvidos ao apelo, não aceitou a correção; não teve confiança no Senhor, nem se aproximou de seu Deus."
             },
             {
-              "verse": "3",
-              "text": "e Balaão pronunciou seu poema: \"Oráculo de Balaão, filho de Beor, oráculo do homem que tem os olhos abertos;"
+              "verse": "9",
+              "text": "Darei aos povos, nesse tempo, lábios purificados, para que todos invoquem o nome do Senhor e lhe prestem culto em união de esforços."
             },
             {
-              "verse": "4",
-              "text": "oráculo daquele que ouve as palavras de Deus, que vê o que o Poderoso lhe faz ver, que cai, e seus olhos se abrem."
+              "verse": "10",
+              "text": "Desde além-rios da Etiópia, os que me adoram, os dispersos do meu povo, me trarão suas oferendas."
             },
             {
-              "verse": "5",
-              "text": "Como são belas as tuas tendas, ó Jacó, e as tuas moradas, ó Israel!"
+              "verse": "11",
+              "text": "Naquele dia, não terás de envergonhar-te por causa de todas as tuas obras com que prevaricaste contra mim; pois eu afastarei do teu meio teus fanfarrões arrogantes, e não continuarás a fazer de meu santo monte motivo de tuas vanglórias."
             },
             {
-              "verse": "6",
-              "text": "Elas se estendem como vales, como jardins ao longo de um rio, como aloés que o Senhor plantou, como cedros junto das águas."
+              "verse": "12",
+              "text": "E deixarei entre vós um punhado de homens humildes e pobres\". E no nome do Senhor porá sua esperança o resto de Israel."
             },
             {
-              "verse": "7",
-              "text": "A água transborda de seus cântaros, e sua semente é ricamente regada. Seu rei é mais poderoso do que Agag, seu reino está em ascensão\"."
-            },
-            {
-              "verse": "15",
-              "text": "E Balaão continuou pronunciando o seu poema: \"Oráculo de Balaão, filho de Beor, oráculo do homem que tem os olhos abertos,"
-            },
-            {
-              "verse": "16",
-              "text": "oráculo daquele que ouve as palavras de Deus, e conhece os pensamentos do Altíssimo, que vê o que o Poderoso lhe faz ver, que cai, e seus olhos se abrem."
-            },
-            {
-              "verse": "17a",
-              "text": "Eu o vejo, mas não agora; e o contemplo, mas não de perto. Uma estrela sai de Jacó, e um cetro se levanta de Israel\"."
+              "verse": "13",
+              "text": "Eles não cometerão iniquidades nem falarão mentiras; não se encontrará em sua boca uma língua enganadora; serão apascentados e repousarão, e ninguém os molestará."
             }
           ]
         },
@@ -84,13 +76,13 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 24(25),4bc-5ab.6-7bc.8-9 (R. 4b)",
+      "reference": "Sl 33(34),2-3.6-7.17-18.19 e 23 (R. 7a)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Fazei-me conhecer a vossa estrada, ó Senhor!"
+              "text": "Este infeliz gritou a Deus e foi ouvido."
             }
           ]
         },
@@ -98,7 +90,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Fazei-me conhecer a vossa estrada, ó Senhor!"
+              "text": "Este infeliz gritou a Deus e foi ouvido."
             }
           ]
         },
@@ -106,7 +98,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Mostrai-me, ó Senhor, vossos caminhos, e fazei-me conhecer a vossa estrada! Vossa verdade me oriente e me conduza, porque sois o Deus da minha salvação."
+              "text": "Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!"
             }
           ]
         },
@@ -114,7 +106,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Recordai, Senhor meu Deus, vossa ternura e a vossa compaixão que são eternas! De mim lembrai-vos, porque sois misericórdia e sois bondade sem limites, ó Senhor!"
+              "text": "Contemplai a sua face e alegrai-vos, e vosso rosto não se cubra de vergonha! Este infeliz gritou a Deus, e foi ouvido, e o Senhor o libertou de toda angústia."
             }
           ]
         },
@@ -122,7 +114,15 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "O Senhor é piedade e retidão, e reconduz ao bom caminho os pecadores. Ele dirige os humildes na justiça, e aos pobres ele ensina o seu caminho."
+              "text": "Mas ele volta a sua face contra os maus, para da terra apagar sua lembrança. Clamam os justos, e o Senhor bondoso escuta e de todas as angústias os liberta."
+            }
+          ]
+        },
+        {
+          "role": "text",
+          "segments": [
+            {
+              "text": "19 Do coração atribulado ele está perto e conforta os de espírito abatido. Mas o Senhor liberta a vida dos seus servos, e castigado não será quem nele espera."
             }
           ]
         }
@@ -131,13 +131,13 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Mt 21,23-27",
+      "reference": "Mt 21,28-32",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Aleluia, Aleluia, Aleluia."
+              "text": "Aleluia, Aleluia, Aleluia"
             }
           ]
         },
@@ -145,7 +145,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Mostrai-nos, ó Senhor, vossa bondade e a vossa salvação nos concedei!"
+              "text": "Vinde, ó Senhor, não tardeis mais; fazei o povo acabar com os seus crimes."
             }
           ]
         },
@@ -169,27 +169,27 @@
           "role": "text",
           "segments": [
             {
-              "text": "Naquele tempo,"
+              "text": "Naquele tempo, disse Jesus aos chefes dos sacerdotes e anciãos do povo:"
             },
             {
-              "verse": "23",
-              "text": "Jesus voltou ao Templo. Enquanto ensinava, os sumos sacerdotes e os anciãos do povo aproximaram-se dele e perguntaram: \"Com que autoridade fazes estas coisas? Quem te deu tal autoridade?\""
+              "verse": "28",
+              "text": "\"Que vos parece? Um homem tinha dois filhos. Dirigindo-se ao primeiro, ele disse: 'Filho, vai trabalhar hoje na vinha!'"
             },
             {
-              "verse": "24",
-              "text": "Jesus respondeu-lhes: \"Também eu vos farei uma pergunta. Se vós me responderdes, também eu vos direi com que autoridade faço estas coisas."
+              "verse": "29",
+              "text": "O filho respondeu: 'Não quero'. Mas depois mudou de opinião e foi."
             },
             {
-              "verse": "25",
-              "text": "Donde vinha o batismo de João? Do céu ou dos homens?\" Eles refletiam entre si: \"Se dissermos: 'Do céu', ele nos dirá: 'Por que não acreditastes nele?'"
+              "verse": "30",
+              "text": "O pai dirigiu-se ao outro filho e disse a mesma coisa. Este respondeu: `Sim, senhor, eu vou'. Mas não foi."
             },
             {
-              "verse": "26",
-              "text": "Se dissermos: 'Dos homens', temos medo do povo, pois todos têm João Batista na conta de profeta\"."
+              "verse": "31",
+              "text": "Qual dos dois fez a vontade do pai?' Os sumos sacerdotes e os anciãos do povo responderam: \"O primeiro\". Então Jesus lhes disse: \"Em verdade vos digo, que os publicanos e as prostitutas vos precedem no Reino de Deus."
             },
             {
-              "verse": "27",
-              "text": "Eles então responderam a Jesus: \"Não sabemos\". Ao que Jesus também respondeu: \"Eu também não vos direi com que autoridade faço estas coisas\"."
+              "verse": "32",
+              "text": "Porque João veio até vós, num caminho de justiça, e vós não acreditastes nele. Ao contrário, os publicanos e as prostitutas creram nele. Vós, porém, mesmo vendo isso, não vos arrependestes para crer nele\"."
             }
           ]
         },
