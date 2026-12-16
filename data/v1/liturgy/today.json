@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T03:19:02-03:00",
+  "generatedAt": "2026-12-16T03:13:36-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "celebration": "3ª Semana do Advento",
   "color": "roxo",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Sf 3,1-2.9-13",
+      "reference": "Is 45,6b-8.18.21b-25",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura da Profecia de Sofonias."
+              "text": "Leitura do Livro do Profeta Isaías."
             }
           ]
         },
@@ -23,35 +23,40 @@
           "role": "text",
           "segments": [
             {
-              "text": "Assim fala o Senhor:"
+              "verse": "6b",
+              "text": "\"Eu sou o Senhor, não há outro,"
             },
             {
-              "verse": "1",
-              "text": "\"Ai de ti, rebelde e desonrada, cidade desumana."
+              "verse": "7",
+              "text": "eu formei a luz e criei as trevas, crio o bem-estar e as condições de mal-estar: sou o Senhor que faço todas estas coisas."
             },
             {
-              "verse": "2",
-              "text": "Ela não prestou ouvidos ao apelo, não aceitou a correção; não teve confiança no Senhor, nem se aproximou de seu Deus."
+              "verse": "8",
+              "text": "Céus, deixai cair orvalho das alturas, e que as nuvens façam chover justiça; abra-se a terra e germine a salvação; brote igualmente a justiça: eu, o Senhor, a criei.\""
             },
             {
-              "verse": "9",
-              "text": "Darei aos povos, nesse tempo, lábios purificados, para que todos invoquem o nome do Senhor e lhe prestem culto em união de esforços."
+              "verse": "18",
+              "text": "Isto diz o Senhor que criou os céus, o próprio Deus que fez a terra, a conformou e consolidou; não a criou para ficar vazia, formou-a para ser habitada: \"Sou eu o Senhor, e não há outro."
             },
             {
-              "verse": "10",
-              "text": "Desde além-rios da Etiópia, os que me adoram, os dispersos do meu povo, me trarão suas oferendas."
+              "verse": "21b",
+              "text": "Acaso não sou eu o Senhor? E não há deus além de mim. Não há um Deus justo, e que salve, a não ser eu."
             },
             {
-              "verse": "11",
-              "text": "Naquele dia, não terás de envergonhar-te por causa de todas as tuas obras com que prevaricaste contra mim; pois eu afastarei do teu meio teus fanfarrões arrogantes, e não continuarás a fazer de meu santo monte motivo de tuas vanglórias."
+              "verse": "22",
+              "text": "Povos de todos os confins da terra, voltai-vos para mim e sereis salvos, eu sou Deus e não há outro."
             },
             {
-              "verse": "12",
-              "text": "E deixarei entre vós um punhado de homens humildes e pobres\". E no nome do Senhor porá sua esperança o resto de Israel."
+              "verse": "23",
+              "text": "Juro por mim mesmo: de minha boca sai o que é justo, a palavra que não volta atrás; todo joelho há de dobrar-se para mim, por mim há de jurar toda língua,"
             },
             {
-              "verse": "13",
-              "text": "Eles não cometerão iniquidades nem falarão mentiras; não se encontrará em sua boca uma língua enganadora; serão apascentados e repousarão, e ninguém os molestará."
+              "verse": "24",
+              "text": "dizendo: Somente no Senhor residem justiça e força\". Comparecerão perante ele, envergonhados, todos os que lhe resistem;"
+            },
+            {
+              "verse": "25",
+              "text": "no Senhor será justificada e glorificada toda a descendência de Israel."
             }
           ]
         },
@@ -76,13 +81,13 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 33(34),2-3.6-7.17-18.19 e 23 (R. 7a)",
+      "reference": "Sl 84(85),9ab-1O.11-12.13-14 (R. cf. Is 45,8)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Este infeliz gritou a Deus e foi ouvido."
+              "text": "Que os céus lá do alto derramem o orvalho, que chova das nuvens o Justo esperado!"
             }
           ]
         },
@@ -90,7 +95,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Este infeliz gritou a Deus e foi ouvido."
+              "text": "Que os céus lá do alto derramem o orvalho, que chova das nuvens o Justo esperado!"
             }
           ]
         },
@@ -98,7 +103,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!"
+              "text": "Quero ouvir o que o Senhor irá falar: é a paz que ele vai anunciar; a paz para o seu povo e seus amigos, para os que voltam ao Senhor seu coração. Está perto a salvação dos que o temem, e a glória habitará em nossa terra."
             }
           ]
         },
@@ -106,7 +111,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Contemplai a sua face e alegrai-vos, e vosso rosto não se cubra de vergonha! Este infeliz gritou a Deus, e foi ouvido, e o Senhor o libertou de toda angústia."
+              "text": "A verdade e o amor se encontrarão, a justiça e a paz se abraçarão; da terra brotará a fidelidade, e a justiça olhará dos altos céus."
             }
           ]
         },
@@ -114,15 +119,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Mas ele volta a sua face contra os maus, para da terra apagar sua lembrança. Clamam os justos, e o Senhor bondoso escuta e de todas as angústias os liberta."
-            }
-          ]
-        },
-        {
-          "role": "text",
-          "segments": [
-            {
-              "text": "19 Do coração atribulado ele está perto e conforta os de espírito abatido. Mas o Senhor liberta a vida dos seus servos, e castigado não será quem nele espera."
+              "text": "O Senhor nos dará tudo o que é bom, e a nossa terra nos dará suas colheitas; a justiça andará na sua frente e a salvação há de seguir os passos seus."
             }
           ]
         }
@@ -131,13 +128,13 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Mt 21,28-32",
+      "reference": "Lc 7,19-23",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Aleluia, Aleluia, Aleluia"
+              "text": "Aleluia, Aleluia, Aleluia."
             }
           ]
         },
@@ -145,7 +142,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Vinde, ó Senhor, não tardeis mais; fazei o povo acabar com os seus crimes."
+              "text": "Tu que trazes boa-nova a Sião, levanta tua voz e anuncia: eis que vem o Senhor Deus com poderio!"
             }
           ]
         },
@@ -153,7 +150,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo Mateus."
+              "text": "Proclamação do Evangelho de Jesus Cristo segundo Lucas."
             }
           ]
         },
@@ -169,27 +166,27 @@
           "role": "text",
           "segments": [
             {
-              "text": "Naquele tempo, disse Jesus aos chefes dos sacerdotes e anciãos do povo:"
+              "text": "Naquele tempo, João convocou dois de seus discípulos,"
             },
             {
-              "verse": "28",
-              "text": "\"Que vos parece? Um homem tinha dois filhos. Dirigindo-se ao primeiro, ele disse: 'Filho, vai trabalhar hoje na vinha!'"
+              "verse": "19",
+              "text": "e mandou-os perguntar ao Senhor: \"És tu aquele que há de vir, ou devemos esperar outro?\""
             },
             {
-              "verse": "29",
-              "text": "O filho respondeu: 'Não quero'. Mas depois mudou de opinião e foi."
+              "verse": "20",
+              "text": "Eles foram ter com Jesus, e disseram: \"João Batista nos mandou a ti para perguntar: 'És tu aquele que há de vir, ou devemos esperar outro?' ''"
             },
             {
-              "verse": "30",
-              "text": "O pai dirigiu-se ao outro filho e disse a mesma coisa. Este respondeu: `Sim, senhor, eu vou'. Mas não foi."
+              "verse": "21",
+              "text": "Nessa mesma hora, Jesus curou de doenças, enfermidades e espíritos malignos a muitas pessoas, e fez muitos cegos recuperarem a vista."
             },
             {
-              "verse": "31",
-              "text": "Qual dos dois fez a vontade do pai?' Os sumos sacerdotes e os anciãos do povo responderam: \"O primeiro\". Então Jesus lhes disse: \"Em verdade vos digo, que os publicanos e as prostitutas vos precedem no Reino de Deus."
+              "verse": "22",
+              "text": "Então, Jesus lhes respondeu: \"Ide contar a João o que vistes e ouvistes: os cegos recuperam a vista, os paralíticos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam, e a Boa Nova é anunciada aos pobres."
             },
             {
-              "verse": "32",
-              "text": "Porque João veio até vós, num caminho de justiça, e vós não acreditastes nele. Ao contrário, os publicanos e as prostitutas creram nele. Vós, porém, mesmo vendo isso, não vos arrependestes para crer nele\"."
+              "verse": "23",
+              "text": "E feliz é aquele que não se escandaliza por causa de mim!\""
             }
           ]
         },
