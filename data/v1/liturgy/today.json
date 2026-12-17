@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T03:13:36-03:00",
+  "generatedAt": "2026-12-17T03:14:21-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "celebration": "3ª Semana do Advento",
   "color": "roxo",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Is 45,6b-8.18.21b-25",
+      "reference": "Gn 49,2.8-10",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura do Livro do Profeta Isaías."
+              "text": "Leitura do Livro do Gênesis."
             }
           ]
         },
@@ -23,40 +23,23 @@
           "role": "text",
           "segments": [
             {
-              "verse": "6b",
-              "text": "\"Eu sou o Senhor, não há outro,"
+              "text": "Naqueles dias, Jacó chamou seus filhos e disse:"
             },
             {
-              "verse": "7",
-              "text": "eu formei a luz e criei as trevas, crio o bem-estar e as condições de mal-estar: sou o Senhor que faço todas estas coisas."
+              "verse": "2",
+              "text": "\"Juntai-vos e ouvi, filhos de Jacó, ouvi Israel, vosso pai!"
             },
             {
               "verse": "8",
-              "text": "Céus, deixai cair orvalho das alturas, e que as nuvens façam chover justiça; abra-se a terra e germine a salvação; brote igualmente a justiça: eu, o Senhor, a criei.\""
+              "text": "Judá, teus irmãos te louvarão; pesará tua mão sobre a nuca de teus inimigos, se prostrarão diante de ti os filhos de teu pai."
             },
             {
-              "verse": "18",
-              "text": "Isto diz o Senhor que criou os céus, o próprio Deus que fez a terra, a conformou e consolidou; não a criou para ficar vazia, formou-a para ser habitada: \"Sou eu o Senhor, e não há outro."
+              "verse": "9",
+              "text": "Judá, filhote de leão: subiste, meu filho, da pilhagem; ele se agacha e se deita como um leão, e como uma leoa; quem o despertará?"
             },
             {
-              "verse": "21b",
-              "text": "Acaso não sou eu o Senhor? E não há deus além de mim. Não há um Deus justo, e que salve, a não ser eu."
-            },
-            {
-              "verse": "22",
-              "text": "Povos de todos os confins da terra, voltai-vos para mim e sereis salvos, eu sou Deus e não há outro."
-            },
-            {
-              "verse": "23",
-              "text": "Juro por mim mesmo: de minha boca sai o que é justo, a palavra que não volta atrás; todo joelho há de dobrar-se para mim, por mim há de jurar toda língua,"
-            },
-            {
-              "verse": "24",
-              "text": "dizendo: Somente no Senhor residem justiça e força\". Comparecerão perante ele, envergonhados, todos os que lhe resistem;"
-            },
-            {
-              "verse": "25",
-              "text": "no Senhor será justificada e glorificada toda a descendência de Israel."
+              "verse": "10",
+              "text": "O cetro não será tirado de Judá, nem o bastão de comando dentre seus pés, até que venha Aquele a quem pertencem, e a quem obedecerão os povos\"."
             }
           ]
         },
@@ -81,13 +64,13 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 84(85),9ab-1O.11-12.13-14 (R. cf. Is 45,8)",
+      "reference": "Sl 71(72),1-2.3-4ab.7-8.17 (R. cf. 7)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Que os céus lá do alto derramem o orvalho, que chova das nuvens o Justo esperado!"
+              "text": "Nos seus dias a justiça florirá e paz em abundância, para sempre."
             }
           ]
         },
@@ -95,7 +78,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Que os céus lá do alto derramem o orvalho, que chova das nuvens o Justo esperado!"
+              "text": "Nos seus dias a justiça florirá e paz em abundância, para sempre."
             }
           ]
         },
@@ -103,7 +86,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Quero ouvir o que o Senhor irá falar: é a paz que ele vai anunciar; a paz para o seu povo e seus amigos, para os que voltam ao Senhor seu coração. Está perto a salvação dos que o temem, e a glória habitará em nossa terra."
+              "text": "Dai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres."
             }
           ]
         },
@@ -111,7 +94,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "A verdade e o amor se encontrarão, a justiça e a paz se abraçarão; da terra brotará a fidelidade, e a justiça olhará dos altos céus."
+              "text": "Das montanhas venha a paz a todo o povo, e desça das colinas a justiça! Este Rei defenderá os que são pobres, os filhos dos humildes salvará"
             }
           ]
         },
@@ -119,7 +102,15 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "O Senhor nos dará tudo o que é bom, e a nossa terra nos dará suas colheitas; a justiça andará na sua frente e a salvação há de seguir os passos seus."
+              "text": "Nos seus dias a justiça florirá e grande paz, até que a lua perca o brilho! De mar a mar estenderá o seu domínio, e desde o rio até os confins de toda a terra!"
+            }
+          ]
+        },
+        {
+          "role": "versicle",
+          "segments": [
+            {
+              "text": "Seja bendito o seu nome para sempre! E que dure como o sol sua memória! Todos os povos serão nele abençoados, todas as gentes cantarão o seu louvor!"
             }
           ]
         }
@@ -128,7 +119,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Lc 7,19-23",
+      "reference": "Mt 1,1-17",
       "lines": [
         {
           "role": "versicle",
@@ -142,7 +133,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Tu que trazes boa-nova a Sião, levanta tua voz e anuncia: eis que vem o Senhor Deus com poderio!"
+              "text": "Ó Sabedoria do Altíssimo, que tudo determina com doçura e com vigor: oh, vem nos ensinar o caminho da prudência!"
             }
           ]
         },
@@ -150,7 +141,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo Lucas."
+              "text": "Proclamação do Evangelho de Jesus Cristo segundo Mateus."
             }
           ]
         },
@@ -166,27 +157,68 @@
           "role": "text",
           "segments": [
             {
-              "text": "Naquele tempo, João convocou dois de seus discípulos,"
+              "verse": "1",
+              "text": "Livro da origem de Jesus Cristo, filho de Davi, filho de Abraão."
             },
             {
-              "verse": "19",
-              "text": "e mandou-os perguntar ao Senhor: \"És tu aquele que há de vir, ou devemos esperar outro?\""
+              "verse": "2",
+              "text": "Abraão gerou Isaac; Isaac gerou Jacó; Jacó gerou Judá e seus irmãos."
             },
             {
-              "verse": "20",
-              "text": "Eles foram ter com Jesus, e disseram: \"João Batista nos mandou a ti para perguntar: 'És tu aquele que há de vir, ou devemos esperar outro?' ''"
+              "verse": "3",
+              "text": "Judá gerou Farés e Zara, cuja mãe era Tamar. Farés gerou Esrom; Esrom gerou Aram;"
             },
             {
-              "verse": "21",
-              "text": "Nessa mesma hora, Jesus curou de doenças, enfermidades e espíritos malignos a muitas pessoas, e fez muitos cegos recuperarem a vista."
+              "verse": "4",
+              "text": "Aram gerou Aminadab; Aminadab gerou Naasson; Naasson gerou Salmon;"
             },
             {
-              "verse": "22",
-              "text": "Então, Jesus lhes respondeu: \"Ide contar a João o que vistes e ouvistes: os cegos recuperam a vista, os paralíticos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam, e a Boa Nova é anunciada aos pobres."
+              "verse": "5",
+              "text": "Salmon gerou Booz, cuja mãe era Raab. Booz gerou Obed, cuja mãe era Rute. Obed gerou Jessé. 6 Jessé gerou o rei Davi. Davi gerou Salomão, daquela que tinha sido a mulher de Urias."
             },
             {
-              "verse": "23",
-              "text": "E feliz é aquele que não se escandaliza por causa de mim!\""
+              "verse": "7",
+              "text": "Salomão gerou Roboão; Roboão gerou Abias; Abias gerou Asa;"
+            },
+            {
+              "verse": "8",
+              "text": "Asa gerou Josafá; Josafá gerou Jorão; Jorão gerou Ozias;"
+            },
+            {
+              "verse": "9",
+              "text": "Ozias gerou Joatão; Joatão gerou Acaz; Acaz gerou Ezequias;"
+            },
+            {
+              "verse": "10",
+              "text": "Ezequias gerou Manassés; Manassés gerou Amon; Amon gerou Josias."
+            },
+            {
+              "verse": "11",
+              "text": "Josias gerou Jeconias e seus irmãos, no tempo do exílio na Babilônia."
+            },
+            {
+              "verse": "12",
+              "text": "Depois do exílio na Babilônia, Jeconias gerou Salatiel; Salatiel gerou Zorobabel;"
+            },
+            {
+              "verse": "13",
+              "text": "Zorobabel gerou Abiud; Abiud gerou Eliaquim; Eliaquim gerou Azor;"
+            },
+            {
+              "verse": "14",
+              "text": "Azor gerou Sadoc; Sadoc gerou Aquim; Aquim gerou Eliud;"
+            },
+            {
+              "verse": "15",
+              "text": "Eliud gerou Eleazar; Eleazar gerou Matã; Matã gerou Jacó."
+            },
+            {
+              "verse": "16",
+              "text": "Jacó gerou José, o esposo de Maria, da qual nasceu Jesus, que é chamado o Cristo."
+            },
+            {
+              "verse": "17",
+              "text": "Assim, as gerações desde Abraão até Davi são quatorze; de Davi até o exílio na Babilônia, quatorze; e do exílio na Babilônia até Cristo, quatorze."
             }
           ]
         },
