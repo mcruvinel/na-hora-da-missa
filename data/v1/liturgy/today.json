@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T03:12:38-03:00",
+  "generatedAt": "2026-12-20T03:13:03-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-19",
-  "celebration": "3ª Semana do Advento",
+  "date": "2026-12-20",
+  "celebration": "4º Domingo do Advento",
   "color": "roxo",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Jz 13,2-7.24-25a",
+      "reference": "2Sm 7,1-5.8b-12.14a.16",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura do Livro dos Juízes."
+              "text": "Leitura do Segundo Livro de Samuel."
             }
           ]
         },
@@ -23,39 +23,52 @@
           "role": "text",
           "segments": [
             {
-              "text": "Naqueles dias,"
+              "verse": "1",
+              "text": "Tendo-se o rei Davi instalado já em sua casa e tendo-lhe o Senhor dado a paz, livrando-o de todos os seus inimigos,"
             },
             {
               "verse": "2",
-              "text": "havia um homem de Saraá, da tribo de Dã, chamado Manué, cuja mulher era estéril."
+              "text": "ele disse ao profeta Natã: \"Vê: eu resido num palácio de cedro, e a arca de Deus está alojada numa tenda!\""
             },
             {
               "verse": "3",
-              "text": "O anjo do Senhor apareceu à mulher e disse-lhe: \"Tu és estéril e não tiveste filhos, mas conceberás e darás à luz um filho."
+              "text": "Natã respondeu ao rei: \"Vai e faze tudo o que diz o teu coração, pois o Senhor está contigo\"."
             },
             {
               "verse": "4",
-              "text": "Toma cuidado de não beberes vinho nem licor, de não comeres coisa alguma impura,"
+              "text": "Mas, nessa mesma noite, a palavra do Senhor foi dirigida a Natã nestes termos:"
             },
             {
               "verse": "5",
-              "text": "pois conceberás e darás à luz um filho. Sua cabeça não será tocada por navalha, porque ele será consagrado ao Senhor desde o ventre materno, e começará a libertar Israel das mãos dos filisteus\"."
+              "text": "\"Vai dizer ao meu servo Davi: 'Assim fala o Senhor: Porventura és tu que me construirás uma casa para eu habitar?"
             },
             {
-              "verse": "6",
-              "text": "A mulher foi dizer ao seu marido: \"Veio visitar-me um homem de Deus, cujo aspecto era terrível como o de um anjo do Senhor. Não lhe perguntei de onde vinha nem ele me revelou o seu nome."
+              "verse": "8b",
+              "text": "Fui eu que te tirei do pastoreio, do meio das ovelhas, para que fosses o chefe do meu povo, Israel."
             },
             {
-              "verse": "7",
-              "text": "Ele disse-me: 'Conceberás e darás à luz um filho. De hoje em diante, toma cuidado para não beberes vinho nem licor, e não comeres nada de impuro, pois o menino será consagrado a Deus, desde o ventre materno até ao dia da sua morte' \"."
+              "verse": "9",
+              "text": "Estive contigo em toda a parte por onde andaste, e exterminei diante de ti todos os teus inimigos, fazendo o teu nome tão célebre como o dos homens mais famosos da terra."
             },
             {
-              "verse": "24",
-              "text": "Ela deu à luz um filho e deu-lhe o nome de Sansão. O menino cresceu e o Senhor o abençoou."
+              "verse": "10",
+              "text": "Vou preparar um lugar para o meu povo, Israel: eu o implantarei, de modo que possa morar lá sem jamais ser inquietado. Os homens violentos não tornarão a oprimi-lo como outrora,"
             },
             {
-              "verse": "25a",
-              "text": "O espírito do Senhor começou a agir nele no Campo de Dã."
+              "verse": "11",
+              "text": "no tempo em que eu estabelecia juízes sobre o meu povo, Israel. Concedo-te uma vida tranquila, livrando-te de todos os teus inimigos. E o Senhor te anuncia que te fará uma casa."
+            },
+            {
+              "verse": "12",
+              "text": "Quando chegar o fim dos teus dias e repousares com teus pais, então, suscitarei, depois de ti, um filho teu, e confirmarei a sua realeza."
+            },
+            {
+              "verse": "14a",
+              "text": "Eu serei para ele um pai e ele será para mim um filho."
+            },
+            {
+              "verse": "16",
+              "text": "Tua casa e teu reino serão estáveis para sempre diante de mim, e teu trono será firme para sempre\"."
             }
           ]
         },
@@ -80,13 +93,13 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 70(71),3-4a.5-6ab.16-17 (R. cf. 8a)",
+      "reference": "Sl 88(89),2-3.4-5.27.29 (R. 2a)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Minha boca se encha de louvor, para que eu cante vossa glória."
+              "text": "Ó Senhor, eu cantarei eternamente o vosso amor!"
             }
           ]
         },
@@ -94,7 +107,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Minha boca se encha de louvor, para que eu cante vossa glória."
+              "text": "Ó Senhor, eu cantarei eternamente o vosso amor!"
             }
           ]
         },
@@ -102,7 +115,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Sede uma rocha protetora para mim, um abrigo bem seguro que me salve! Porque sois a minha força e meu amparo, o meu refúgio, proteção e segurança! Libertai-me, ó meu Deus, das mãos do ímpio"
+              "text": "Ó Senhor, eu cantarei eternamente o vosso amor, de geração em geração eu cantarei vossa verdade! Porque dissestes: \"O amor é garantido para sempre!\" E a vossa lealdade é tão firme como os céus."
             }
           ]
         },
@@ -110,7 +123,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Porque sois, ó Senhor Deus, minha esperança, em vós confio desde a minha juventude! Sois meu apoio desde antes que eu nascesse, desde o seio maternal, o meu amparo"
+              "text": "\"Eu firmei uma Aliança com meu servo, meu eleito, e eu fiz um juramento a Davi, meu servidor. Para sempre, no teu trono, firmarei tua linhagem, de geração em geração garantirei o teu reinado!"
             }
           ]
         },
@@ -118,7 +131,58 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Cantarei vossos portentos, ó Senhor, lembrarei vossa justiça sem igual! Vós me ensinastes desde a minha juventude, e até hoje canto as vossas maravilhas."
+              "text": "Ele, então, me invocará: 'Ó Senhor, vós sois meu Pai, sois meu Deus, sois meu Rochedo onde encontro a salvação!' Guardarei eternamente para ele a minha graça e com ele firmarei minha Aliança indissolúvel\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "second",
+      "title": "Segunda Leitura",
+      "reference": "Rm 16,25-27",
+      "lines": [
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Leitura da Carta de São Paulo aos Romanos."
+            }
+          ]
+        },
+        {
+          "role": "text",
+          "segments": [
+            {
+              "text": "Irmãos:"
+            },
+            {
+              "verse": "25",
+              "text": "Glória seja dada àquele que tem o poder de vos confirmar na fidelidade ao meu evangelho e à pregação de Jesus Cristo, de acordo com a revelação do mistério mantido em sigilo desde sempre."
+            },
+            {
+              "verse": "26",
+              "text": "Agora este mistério foi manifestado e, mediante as Escrituras proféticas, conforme determinação do Deus eterno, foi levado ao conhecimento de todas as nações, para trazê-las à obediência da fé."
+            },
+            {
+              "verse": "27",
+              "text": "A ele, o único Deus, o sábio, por meio de Jesus Cristo, a glória, pelos séculos dos séculos. Amém!"
+            }
+          ]
+        },
+        {
+          "role": "versicle",
+          "segments": [
+            {
+              "text": "Palavra do Senhor."
+            }
+          ]
+        },
+        {
+          "role": "response",
+          "segments": [
+            {
+              "text": "Graças a Deus."
             }
           ]
         }
@@ -127,7 +191,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Lc 1,5-25",
+      "reference": "Lc 1,26-38",
       "lines": [
         {
           "role": "versicle",
@@ -141,7 +205,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Ó Raiz de Jessé, sinal das nações: oh, vinde livrar-nos, e não tardeis mais!"
+              "text": "Eis a serva do Senhor; cumpra-se em mim a tua palavra!"
             }
           ]
         },
@@ -165,88 +229,59 @@
           "role": "text",
           "segments": [
             {
-              "verse": "5",
-              "text": "Nos dias de Herodes, rei da Judeia, vivia um sacerdote chamado Zacarias, do grupo de Abia. Sua esposa era descendente de Aarão e chamava-se Isabel."
+              "text": "Naquele tempo,"
             },
             {
-              "verse": "6",
-              "text": "Ambos eram justos diante de Deus e obedeciam fielmente a todos os mandamentos e ordens do Senhor."
+              "verse": "26",
+              "text": "o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré,"
             },
             {
-              "verse": "7",
-              "text": "Não tinham filhos, porque Isabel era estéril, e os dois já eram de idade avançada."
+              "verse": "27",
+              "text": "a uma virgem, prometida em casamento a um homem chamado José. Ele era descendente de Davi e o nome da virgem era Maria"
             },
             {
-              "verse": "8",
-              "text": "Em certa ocasião, Zacarias estava exercendo as funções sacerdotais no Templo, pois era a vez do seu grupo."
+              "verse": "28",
+              "text": "O anjo entrou onde ela estava e disse: \"Alegra-te, cheia de graça, o Senhor está contigo!\""
             },
             {
-              "verse": "9",
-              "text": "Conforme o costume dos sacerdotes, ele foi sorteado para entrar no Santuário, e fazer a oferta do incenso."
+              "verse": "29",
+              "text": "Maria ficou perturbada com essas palavras e começou a pensar qual seria o significado da saudação."
             },
             {
-              "verse": "10",
-              "text": "Toda a assembleia do povo estava do lado de fora rezando, enquanto o incenso estava sendo oferecido."
+              "verse": "30",
+              "text": "O anjo, então, disse-lhe: \"Não tenhas medo, Maria, porque encontraste graça diante de Deus."
             },
             {
-              "verse": "11",
-              "text": "Então apareceu-lhe o anjo do Senhor, de pé, à direita do altar do incenso."
+              "verse": "31",
+              "text": "Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus."
             },
             {
-              "verse": "12",
-              "text": "Ao vê-lo, Zacarias ficou perturbado e o temor apoderou-se dele."
+              "verse": "32",
+              "text": "Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi."
             },
             {
-              "verse": "13",
-              "text": "Mas o anjo disse: \"Não tenhas medo, Zacarias, porque Deus ouviu tua súplica. Tua esposa, Isabel, vai ter um filho, e tu lhe darás o nome de João."
+              "verse": "33",
+              "text": "Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim\"."
             },
             {
-              "verse": "14",
-              "text": "Tu ficarás alegre e feliz, e muita gente se alegrará com o nascimento do menino,"
+              "verse": "34",
+              "text": "Maria perguntou ao anjo: \"Como acontecerá isso, se eu não conheço homem algum?\""
             },
             {
-              "verse": "15",
-              "text": "porque ele vai ser grande diante do Senhor. Não beberá vinho nem bebida fermentada e, desde o ventre materno, ficará repleto do Espírito Santo."
+              "verse": "35",
+              "text": "O anjo respondeu: \"O Espírito virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra. Por isso, o menino que vai nascer será chamado Santo, Filho de Deus."
             },
             {
-              "verse": "16",
-              "text": "Ele reconduzirá muitos do povo de Israel ao Senhor seu Deus."
+              "verse": "36",
+              "text": "Também Isabel, tua parenta, concebeu um filho na velhice. Este já é o sexto mês daquela que era considerada estéril,"
             },
             {
-              "verse": "17",
-              "text": "E há de caminhar à frente deles, com o espírito e o poder de Elias, a fim de converter os corações dos pais aos filhos, e os rebeldes à sabedoria dos justos, preparando para o Senhor um povo bem disposto\"."
+              "verse": "37",
+              "text": "porque para Deus nada é impossível\"."
             },
             {
-              "verse": "18",
-              "text": "Então Zacarias perguntou ao anjo: \"Como terei certeza disto? Sou velho e minha mulher é de idade avançada\"."
-            },
-            {
-              "verse": "19",
-              "text": "O anjo respondeu-lhe: \"Eu sou Gabriel. Estou sempre na presença de Deus, e fui enviado para dar-te esta boa notícia."
-            },
-            {
-              "verse": "20",
-              "text": "Eis que ficarás mudo e não poderás falar, até ao dia em que essas coisas acontecerem, porque tu não acreditaste nas minhas palavras, que hão de se cumprir no tempo certo\"."
-            },
-            {
-              "verse": "21",
-              "text": "O povo estava esperando Zacarias, e admirava-se com a sua demora no Santuário."
-            },
-            {
-              "verse": "22",
-              "text": "Quando saiu, não podia falar-lhes. E compreenderam que ele tinha tido uma visão no Santuário. Zacarias falava com sinais e continuava mudo."
-            },
-            {
-              "verse": "23",
-              "text": "Depois que terminou seus dias de serviço no Santuário, Zacarias voltou para casa."
-            },
-            {
-              "verse": "24",
-              "text": "Algum tempo depois, sua esposa Isabel ficou grávida, e escondeu-se durante cinco meses."
-            },
-            {
-              "verse": "25",
-              "text": "Ela dizia: \"Eis o que o Senhor fez por mim, nos dias em que ele se dignou tirar-me da humilhação pública!\""
+              "verse": "38",
+              "text": "Maria, então, disse: \"Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra!\" E o anjo retirou-se."
             }
           ]
         },
