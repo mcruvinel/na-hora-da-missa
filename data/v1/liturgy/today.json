@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T03:20:26-03:00",
+  "generatedAt": "2026-12-22T03:14:52-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "celebration": "4ª Semana do Advento",
   "color": "roxo",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Ct 2,8-14 ou Sf 3,14-18a",
+      "reference": "1Sm 1,24-28",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura do Cântico dos Cânticos."
+              "text": "Leitura do Primeiro Livro de Samuel."
             }
           ]
         },
@@ -23,81 +23,27 @@
           "role": "text",
           "segments": [
             {
-              "verse": "8",
-              "text": "É a voz do meu amado! Eis que ele vem saltando pelos montes, pulando sobre as colinas."
+              "text": "Naqueles dias,"
             },
             {
-              "verse": "9",
-              "text": "O meu amado parece uma gazela, ou um cervo ainda novo. Eis que ele está de pé atrás de nossa parede, espiando pelas janelas, observando através das grades."
+              "verse": "24",
+              "text": "Ana, logo que o desmamou, levou consigo Samuel à casa do Senhor em Silo, e mais um novilho de três anos, três arrobas de farinha e um odre de vinho. O menino, porém, era ainda uma criança."
             },
             {
-              "verse": "10",
-              "text": "O meu amado me fala dizendo: \"Levanta-te, minha amada, minha rola, formosa minha, e vem!"
+              "verse": "25",
+              "text": "Depois de sacrificarem o novilho, apresentaram o menino a Eli."
             },
             {
-              "verse": "11",
-              "text": "O inverno já passou, as chuvas pararam e já se foram."
+              "verse": "26",
+              "text": "E Ana disse-lhe: \"Ouve, meu senhor, por tua vida, eu sou a mulher que esteve aqui orando ao Senhor, na tua presença."
             },
             {
-              "verse": "12",
-              "text": "No campo aparecem as flores, chegou o tempo das canções, a rola já faz ouvir seu canto em nossa terra."
+              "verse": "27",
+              "text": "Eis o menino por quem eu pedi, e o Senhor ouviu a minha súplica."
             },
             {
-              "verse": "13",
-              "text": "Da figueira brotam os primeiros frutos, soltam perfume as vinhas em flor. Levanta-te, minha amada, formosa minha, e vem!"
-            },
-            {
-              "verse": "14",
-              "text": "Minha rola, que moras nas fendas da rocha, no esconderijo escarpado, mostra-me teu rosto, deixa-me ouvir tua voz! Pois a tua voz é tão doce, e gracioso o teu semblante\". Palavra do Senhor."
-            }
-          ]
-        },
-        {
-          "role": "rubric",
-          "segments": [
-            {
-              "text": "OU"
-            }
-          ]
-        },
-        {
-          "role": "rubric",
-          "segments": [
-            {
-              "text": "Primeira Leitura (Sf 3,14-18a)"
-            }
-          ]
-        },
-        {
-          "role": "rubric",
-          "segments": [
-            {
-              "text": "Leitura da Profecia de Sofonias."
-            }
-          ]
-        },
-        {
-          "role": "text",
-          "segments": [
-            {
-              "verse": "14",
-              "text": "Canta de alegria, cidade de Sião; rejubila, povo de Israel! Alegra-te e exulta de todo o coração, cidade de Jerusalém!"
-            },
-            {
-              "verse": "15",
-              "text": "O Senhor revogou a sentença contra ti, afastou teus inimigos; o rei de Israel é o Senhor, ele está no meio de ti, nunca mais temerás o mal."
-            },
-            {
-              "verse": "16",
-              "text": "Naquele dia, se dirá a Jerusalém: \"Não temas, Sião, não te deixes levar pelo desânimo!"
-            },
-            {
-              "verse": "17",
-              "text": "O Senhor, teu Deus, está no meio de ti, o valente guerreiro que te salva; ele exultará de alegria por ti, movido por amor; exultará por ti, entre louvores"
-            },
-            {
-              "verse": "18a",
-              "text": "como nos dias de festa\"."
+              "verse": "28",
+              "text": "Portanto, eu também o ofereço ao Senhor, a fim de que só a ele sirva em todos os dias da sua vida\". E adoraram o Senhor."
             }
           ]
         },
@@ -121,14 +67,14 @@
     },
     {
       "kind": "psalm",
-      "title": "Responsório",
-      "reference": "Sl 32(33),2-3.11-12.20-21 (R. 1a e 3a)",
+      "title": "Responsório Cânt.: 1Sm 2,1.4-5.6-7.8abcd",
+      "reference": "Cânt.: 1Sm 2,1.4-5.6-7.8abcd (R. 1a)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Ó justos, alegrai-vos no Senhor! Cantai para o Senhor um canto novo!"
+              "text": "Meu coração exultou no meu Senhor, Salvador."
             }
           ]
         },
@@ -136,7 +82,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Ó justos, alegrai-vos no Senhor! Cantai para o Senhor um canto novo!"
+              "text": "Meu coração exultou no meu Senhor, Salvador."
             }
           ]
         },
@@ -144,7 +90,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Dai graças ao Senhor ao som da harpa, na lira de dez cordas celebrai-o! Cantai para o Senhor um canto novo, com arte sustentai a louvação!"
+              "text": "Exulta no Senhor meu coração, e se eleva a minha fronte no meu Deus; Minha boca desafia os meus rivais porque me alegro com a vossa salvação."
             }
           ]
         },
@@ -152,7 +98,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Mas os desígnios do Senhor são para sempre, e os pensamentos que ele traz no coração, de geração em geração, vão perdurar. Feliz o povo cujo Deus é o Senhor, e a nação que escolheu por sua herança!"
+              "text": "O arco dos fortes foi dobrado, foi quebrado, mas os fracos se vestiram de vigor. Os saciados se empregaram por um pão, mas os pobres e os famintos se fartaram. Muitas vezes deu à luz a que era estéril, mas a mãe de muitos filhos definhou."
             }
           ]
         },
@@ -160,7 +106,15 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "No Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Por isso o nosso coração se alegra nele, seu santo nome é nossa única esperança."
+              "text": "É o Senhor quem dá a morte e dá a vida, faz descer à sepultura e faz voltar; é o Senhor quem faz o pobre e faz o rico, é o Senhor quem nos humilha e nos exalta."
+            }
+          ]
+        },
+        {
+          "role": "versicle",
+          "segments": [
+            {
+              "text": "O Senhor ergue do pó o homem fraco, e do lixo ele retira o indigente, para fazê-los assentar-se com os nobres num lugar de muita honra e distinção."
             }
           ]
         }
@@ -169,7 +123,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Lc 1,39-45",
+      "reference": "Lc 1,46-56",
       "lines": [
         {
           "role": "versicle",
@@ -183,7 +137,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Ó Emanuel, sois nosso rei e orientador: vinde salvar-nos, ó Senhor e nosso Deus!"
+              "text": "Ó Rei e Senhor das nações, e pedra angular da Igreja, vinde salvar a mulher e o homem, que, um dia, formastes do barro."
             }
           ]
         },
@@ -207,32 +161,51 @@
           "role": "text",
           "segments": [
             {
-              "verse": "39",
-              "text": "Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia."
+              "text": "Naquele tempo,"
             },
             {
-              "verse": "40",
-              "text": "Entrou na casa de Zacarias e cumprimentou Isabel."
+              "verse": "46",
+              "text": "Maria disse: \"A minha alma engrandece o Senhor,"
             },
             {
-              "verse": "41",
-              "text": "Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo."
+              "verse": "47",
+              "text": "e o meu espírito se alegra em Deus, meu Salvador,"
             },
             {
-              "verse": "42",
-              "text": "Com um grande grito, exclamou: \"Bendita és tu entre as mulheres e bendito é o fruto do teu ventre!"
+              "verse": "48",
+              "text": "porque olhou para a humildade de sua serva. Doravante todas as gerações me chamarão bem-aventurada,"
             },
             {
-              "verse": "43",
-              "text": "Como posso merecer que a mãe do meu Senhor me venha visitar?"
+              "verse": "49",
+              "text": "porque o Todo-poderoso fez grandes coisas em meu favor. O seu nome é santo,"
             },
             {
-              "verse": "44",
-              "text": "Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre."
+              "verse": "50",
+              "text": "e sua misericórdia se estende, de geração em geração, a todos os que o temem."
             },
             {
-              "verse": "45",
-              "text": "Bem-aventurada aquela que acreditou, porque será cumprido, o que o Senhor lhe prometeu\"."
+              "verse": "51",
+              "text": "Ele mostrou a força de seu braço: dispersou os soberbos de coração."
+            },
+            {
+              "verse": "52",
+              "text": "Derrubou do trono os poderosos e elevou os humildes."
+            },
+            {
+              "verse": "53",
+              "text": "Encheu de bens os famintos, e despediu os ricos de mãos vazias."
+            },
+            {
+              "verse": "54",
+              "text": "Socorreu Israel, seu servo, lembrando-se de sua misericórdia,"
+            },
+            {
+              "verse": "55",
+              "text": "conforme prometera aos nossos pais, em favor de Abraão e de sua descendência, para sempre\"."
+            },
+            {
+              "verse": "56",
+              "text": "Maria ficou três meses com Isabel; depois voltou para casa."
             }
           ]
         },
