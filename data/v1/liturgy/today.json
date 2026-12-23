@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T03:14:52-03:00",
+  "generatedAt": "2026-12-23T03:14:09-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "celebration": "4ª Semana do Advento",
   "color": "roxo",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "1Sm 1,24-28",
+      "reference": "Ml 3,1-4.23-24",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura do Primeiro Livro de Samuel."
+              "text": "Leitura da Profecia de Malaquias."
             }
           ]
         },
@@ -23,27 +23,31 @@
           "role": "text",
           "segments": [
             {
-              "text": "Naqueles dias,"
+              "text": "Assim fala o Senhor Deus:"
+            },
+            {
+              "verse": "1",
+              "text": "\"Eis que envio meu anjo, e ele há de preparar o caminho para mim; logo chegará ao seu templo o Dominador, que tentais encontrar, e o anjo da aliança, que desejais. Ei-lo que vem, diz o Senhor dos exércitos;"
+            },
+            {
+              "verse": "2",
+              "text": "e quem poderá fazer-lhe frente, no dia de sua chegada? E quem poderá resistir-lhe, quando ele aparecer? Ele é como o fogo da forja e como a barrela dos lavadeiros;"
+            },
+            {
+              "verse": "3",
+              "text": "e estará a postos, como para fazer derreter e purificar a prata: assim ele purificará os filhos de Levi e os refinará como ouro e como prata, e eles poderão assim fazer oferendas justas ao Senhor."
+            },
+            {
+              "verse": "4",
+              "text": "Será então aceitável ao Senhor a oblação de Judá e de Jerusalém, como nos primeiros tempos e nos anos antigos."
+            },
+            {
+              "verse": "23",
+              "text": "Eis que eu vos enviarei o profeta Elias, antes que venha o dia do Senhor, dia grande e terrível;"
             },
             {
               "verse": "24",
-              "text": "Ana, logo que o desmamou, levou consigo Samuel à casa do Senhor em Silo, e mais um novilho de três anos, três arrobas de farinha e um odre de vinho. O menino, porém, era ainda uma criança."
-            },
-            {
-              "verse": "25",
-              "text": "Depois de sacrificarem o novilho, apresentaram o menino a Eli."
-            },
-            {
-              "verse": "26",
-              "text": "E Ana disse-lhe: \"Ouve, meu senhor, por tua vida, eu sou a mulher que esteve aqui orando ao Senhor, na tua presença."
-            },
-            {
-              "verse": "27",
-              "text": "Eis o menino por quem eu pedi, e o Senhor ouviu a minha súplica."
-            },
-            {
-              "verse": "28",
-              "text": "Portanto, eu também o ofereço ao Senhor, a fim de que só a ele sirva em todos os dias da sua vida\". E adoraram o Senhor."
+              "text": "o coração dos pais há de voltar-se para os filhos, e o coração dos filhos para seus pais, para que eu não intervenha, ferindo de maldição a vossa terra\"."
             }
           ]
         },
@@ -67,14 +71,14 @@
     },
     {
       "kind": "psalm",
-      "title": "Responsório Cânt.: 1Sm 2,1.4-5.6-7.8abcd",
-      "reference": "Cânt.: 1Sm 2,1.4-5.6-7.8abcd (R. 1a)",
+      "title": "Responsório",
+      "reference": "Sl 24(25),4-5ab.8-9.10 e 14 (R. Lc 21,28)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Meu coração exultou no meu Senhor, Salvador."
+              "text": "Levantai vossa cabeça e olhai, pois, a vossa redenção se aproxima!"
             }
           ]
         },
@@ -82,7 +86,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Meu coração exultou no meu Senhor, Salvador."
+              "text": "Levantai vossa cabeça e olhai, pois, a vossa redenção se aproxima!"
             }
           ]
         },
@@ -90,7 +94,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Exulta no Senhor meu coração, e se eleva a minha fronte no meu Deus; Minha boca desafia os meus rivais porque me alegro com a vossa salvação."
+              "text": "Mostrai-me, ó Senhor, vossos caminhos, e fazei-me conhecer a vossa estrada! Vossa verdade me oriente e me conduza, porque sois o Deus da minha salvação!"
             }
           ]
         },
@@ -98,7 +102,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "O arco dos fortes foi dobrado, foi quebrado, mas os fracos se vestiram de vigor. Os saciados se empregaram por um pão, mas os pobres e os famintos se fartaram. Muitas vezes deu à luz a que era estéril, mas a mãe de muitos filhos definhou."
+              "text": "O Senhor é piedade e retidão, e reconduz ao bom caminho os pecadores. Ele dirige os humildes na justiça, e aos pobres ele ensina o seu caminho."
             }
           ]
         },
@@ -106,15 +110,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "É o Senhor quem dá a morte e dá a vida, faz descer à sepultura e faz voltar; é o Senhor quem faz o pobre e faz o rico, é o Senhor quem nos humilha e nos exalta."
-            }
-          ]
-        },
-        {
-          "role": "versicle",
-          "segments": [
-            {
-              "text": "O Senhor ergue do pó o homem fraco, e do lixo ele retira o indigente, para fazê-los assentar-se com os nobres num lugar de muita honra e distinção."
+              "text": "Verdade e amor são os caminhos do Senhor para quem guarda sua Aliança e seus preceitos. O Senhor se torna íntimo aos que o temem e lhes dá a conhecer sua Aliança."
             }
           ]
         }
@@ -123,7 +119,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Lc 1,46-56",
+      "reference": "Lc 1,57-66",
       "lines": [
         {
           "role": "versicle",
@@ -137,7 +133,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Ó Rei e Senhor das nações, e pedra angular da Igreja, vinde salvar a mulher e o homem, que, um dia, formastes do barro."
+              "text": "Ó Rei e Senhor das nações e Pedra angular da Igreja, vinde salvar a mulher e o homem, que, um dia, formastes do barro."
             }
           ]
         },
@@ -161,51 +157,40 @@
           "role": "text",
           "segments": [
             {
-              "text": "Naquele tempo,"
+              "verse": "57",
+              "text": "Completou-se o tempo da gravidez de Isabel, e ela deu à luz um filho."
             },
             {
-              "verse": "46",
-              "text": "Maria disse: \"A minha alma engrandece o Senhor,"
+              "verse": "58",
+              "text": "Os vizinhos e parentes ouviram dizer como o Senhor tinha sido misericordioso para com Isabel, e alegraram-se com ela."
             },
             {
-              "verse": "47",
-              "text": "e o meu espírito se alegra em Deus, meu Salvador,"
+              "verse": "59",
+              "text": "No oitavo dia, foram circuncidar o menino, e queriam dar-lhe o nome de seu pai, Zacarias."
             },
             {
-              "verse": "48",
-              "text": "porque olhou para a humildade de sua serva. Doravante todas as gerações me chamarão bem-aventurada,"
+              "verse": "60",
+              "text": "A mãe porém disse: \"Não! Ele vai chamar-se João.\""
             },
             {
-              "verse": "49",
-              "text": "porque o Todo-poderoso fez grandes coisas em meu favor. O seu nome é santo,"
+              "verse": "61",
+              "text": "Os outros disseram: \"Não existe nenhum parente teu com esse nome!\""
             },
             {
-              "verse": "50",
-              "text": "e sua misericórdia se estende, de geração em geração, a todos os que o temem."
+              "verse": "62",
+              "text": "Então fizeram sinais ao pai, perguntando como ele queria que o menino se chamasse."
             },
             {
-              "verse": "51",
-              "text": "Ele mostrou a força de seu braço: dispersou os soberbos de coração."
+              "verse": "63",
+              "text": "Zacarias pediu uma tabuinha, e escreveu: \"João é o seu nome.\""
             },
             {
-              "verse": "52",
-              "text": "Derrubou do trono os poderosos e elevou os humildes."
+              "verse": "64",
+              "text": "No mesmo instante, a boca de Zacarias se abriu, sua língua se soltou, e ele começou a louvar a Deus."
             },
             {
-              "verse": "53",
-              "text": "Encheu de bens os famintos, e despediu os ricos de mãos vazias."
-            },
-            {
-              "verse": "54",
-              "text": "Socorreu Israel, seu servo, lembrando-se de sua misericórdia,"
-            },
-            {
-              "verse": "55",
-              "text": "conforme prometera aos nossos pais, em favor de Abraão e de sua descendência, para sempre\"."
-            },
-            {
-              "verse": "56",
-              "text": "Maria ficou três meses com Isabel; depois voltou para casa."
+              "verse": "65",
+              "text": "Todos os vizinhos ficaram com medo, e a notícia espalhou-se por toda a região montanhosa da Judeia. 66 E todos os que ouviam a notícia, ficavam pensando: \"O que virá a ser este menino?\" De fato, a mão do Senhor estava com ele."
             }
           ]
         },
