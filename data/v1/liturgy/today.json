@@ -1,90 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T03:14:20-03:00",
+  "generatedAt": "2026-12-25T03:14:21-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-24",
-  "celebration": "4ª Semana do Advento",
-  "color": "roxo",
+  "date": "2026-12-25",
+  "celebration": "Natal de Nosso Senhor Jesus Cristo – Solenidade",
+  "color": "branco",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "2Sm 7,1-5.8b-12.14a.16 e Is 62,1-5",
+      "reference": "Is 62,11-12 e Is 52,7-10",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura do Segundo Livro de Samuel."
-            }
-          ]
-        },
-        {
-          "role": "text",
-          "segments": [
-            {
-              "verse": "1",
-              "text": "Tendo-se o rei Davi instalado já em sua casa e tendo-lhe o Senhor dado a paz, livrando-o de todos os seus inimigos,"
-            },
-            {
-              "verse": "2",
-              "text": "ele disse ao profeta Natã: \"Vê: eu resido num palácio de cedro, e a arca de Deus está alojada numa tenda!\""
-            },
-            {
-              "verse": "3",
-              "text": "Natã respondeu ao rei: \"Vai e faze tudo o que diz o teu coração, pois o Senhor está contigo\"."
-            },
-            {
-              "verse": "4",
-              "text": "Mas, naquela mesma noite, a palavra do Senhor foi dirigida a Natã nestes termos:"
-            },
-            {
-              "verse": "5",
-              "text": "\"Vai dizer ao meu servo Davi: Assim fala o Senhor: 'Porventura és tu que me construirás uma casa para eu habitar?"
-            },
-            {
-              "verse": "8b",
-              "text": "Fui eu que te tirei do pastoreio, do meio das ovelhas, para que fosses o chefe do meu povo, Israel."
-            },
-            {
-              "verse": "9",
-              "text": "Estive contigo em toda a parte por onde andaste, e exterminei diante de ti todos os teus inimigos, fazendo o teu nome tão célebre como o dos homens mais famosos da terra."
-            },
-            {
-              "verse": "10",
-              "text": "Vou preparar um lugar para o meu povo, Israel: eu o implantarei, de modo que possa morar lá sem jamais ser inquietado. Os homens violentos não tornarão a oprimi-lo como outrora,"
-            },
-            {
-              "verse": "11",
-              "text": "no tempo em que eu estabelecia juízes sobre o meu povo, Israel. Concedo-te uma vida tranquila, livrando-te de todos os teus inimigos. E o Senhor te anuncia que te fará uma casa."
-            },
-            {
-              "verse": "12",
-              "text": "Quando chegar o fim dos teus dias e repousares com teus pais, então, suscitarei, depois de ti, um filho teu, e confirmarei a sua realeza."
-            },
-            {
-              "verse": "14a",
-              "text": "Eu serei para ele um pai e ele será para mim um filho."
-            },
-            {
-              "verse": "16",
-              "text": "Tua casa e teu reino serão estáveis para sempre diante de mim, e teu trono será firme para sempre' \"."
-            }
-          ]
-        },
-        {
-          "role": "rubric",
-          "segments": [
-            {
-              "text": "Missa da Vigília"
-            }
-          ]
-        },
-        {
-          "role": "rubric",
-          "segments": [
-            {
-              "text": "Primeira Leitura (Is 62,1-5)"
+              "text": "Missa da aurora"
             }
           ]
         },
@@ -100,23 +31,63 @@
           "role": "text",
           "segments": [
             {
-              "text": "Por amor de Sião não me calarei, por amor de Jerusalém não descansarei, enquanto não surgir nela, como um luzeiro, a justiça e não se acender nela, como uma tacha, a salvação."
+              "text": "Eis que o Senhor fez-se ouvir até as extremidades da terra: \"Dizei à cidade de Sião: Eis que está chegando o teu salvador, com a recompensa já em suas mãos e o prêmio à sua disposição."
             },
             {
-              "verse": "2",
-              "text": "As nações verão a tua justiça, todos os reis verão a tua glória; serás chamada com um nome novo, que a boca do Senhor há de designar."
+              "verse": "12",
+              "text": "O povo será chamado Povo santo, os Resgatados do Senhor; e tu terás por nome Desejada, Cidade-não-abandonada\"."
+            }
+          ]
+        },
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Palavra do Senhor."
+            }
+          ]
+        },
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Missa do dia"
+            }
+          ]
+        },
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Primeira Leitura (Is 52,7-10)"
+            }
+          ]
+        },
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Leitura do Livro do Profeta Isaías"
+            }
+          ]
+        },
+        {
+          "role": "text",
+          "segments": [
+            {
+              "text": "Como são belos, andando sobre os montes, os pés de quem anuncia e prega a paz, de quem anuncia o bem e prega a salvação, e diz a Sião: \"Reina teu Deus!\""
             },
             {
-              "verse": "3",
-              "text": "E serás uma coroa de glória na mão do Senhor, um diadema real nas mãos de teu Deus."
+              "verse": "8",
+              "text": "Ouve-se a voz de teus vigias, eles levantam a voz, estão exultantes de alegria, sabem que verão com os próprios olhos o Senhor voltar a Sião."
             },
             {
-              "verse": "4",
-              "text": "Não mais te chamarão Abandonada, e tua terra não mais será chamada Deserta; teu nome será Minha Predileta e tua terra será a Bem-Casada, pois o Senhor agradou-se de ti e tua terra será desposada."
+              "verse": "9",
+              "text": "Alegrai-vos e exultai ao mesmo tempo, ó ruínas de Jerusalém, o Senhor consolou seu povo e resgatou Jerusalém."
             },
             {
-              "verse": "5",
-              "text": "Assim como o jovem desposa a donzela, assim teus filhos te desposam; e como a noiva é a alegria do noivo, assim também tu és a alegria de teu Deus."
+              "verse": "10",
+              "text": "O Senhor desnudou seu santo braço aos olhos de todas as nações; todos os confins da terra hão de ver a salvação que vem do nosso Deus."
             }
           ]
         },
@@ -140,14 +111,14 @@
     },
     {
       "kind": "psalm",
-      "title": "Responsório",
-      "reference": "(Sl 88(89),2-3.4-5.27 e 29 (R. 2a)) e SI 88(89),4-5.16-17.27.29",
+      "title": "Responsório SI 96",
+      "reference": "SI 96(97),1.6.11-12 e Sl 97(98),1.2-3ab.3cd-4.5-6 (R. 3cd)",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Missa da manhã"
+              "text": "Missa da aurora"
             }
           ]
         },
@@ -155,7 +126,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Ó Senhor, eu cantarei eternamente o vosso amor!"
+              "text": "Brilha hoje uma luz sobre nós, pois nasceu para nós o Senhor."
             }
           ]
         },
@@ -163,7 +134,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Ó Senhor, eu cantarei eternamente o vosso amor!"
+              "text": "Brilha hoje uma luz sobre nós, pois nasceu para nós o Senhor."
             }
           ]
         },
@@ -171,7 +142,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Ó Senhor, eu cantarei eternamente o vosso amor, de geração em geração eu cantarei vossa verdade! Porque dissestes: \"O amor é garantido para sempre!\" E a vossa lealdade é tão firme como os céus."
+              "text": "Deus é Rei! Exulte a terra de alegria, e as ilhas numerosas rejubilem! E proclama o céu sua justiça, todos os povos podem ver a sua glória."
             }
           ]
         },
@@ -179,15 +150,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "\"Eu firmei uma Aliança com meu servo, meu eleito, e eu fiz um juramento a Davi, meu servidor. Para sempre, no teu trono, firmarei tua linhagem, de geração em geração garantirei o teu reinado!\""
-            }
-          ]
-        },
-        {
-          "role": "versicle",
-          "segments": [
-            {
-              "text": "Ele, então, me invocará: 'Ó Senhor, vós sois meu Pai, sois meu Deus, sois meu Rochedo onde encontro a salvação!' Guardarei eternamente para ele a minha graça e com ele firmarei minha Aliança indissolúvel."
+              "text": "Uma luz já se levanta para os justos, e a alegria para os retos corações. Homens justos, alegrai-vos no Senhor, celebrai e bendizei seu santo nome!"
             }
           ]
         },
@@ -195,7 +158,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Missa da Vigília"
+              "text": "Missa do dia"
             }
           ]
         },
@@ -203,7 +166,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Responsório SI 88(89),4-5.16-17.27.29"
+              "text": "Responsório Sl 97(98),1.2-3ab.3cd-4.5-6 (R. 3cd)"
             }
           ]
         },
@@ -211,7 +174,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Senhor, eu cantarei eternamente o vosso amor!"
+              "text": "Os confins do universo contemplaram a salvação do nosso Deus."
             }
           ]
         },
@@ -219,7 +182,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Senhor, eu cantarei eternamente o vosso amor!"
+              "text": "Os confins do universo contemplaram a salvação do nosso Deus."
             }
           ]
         },
@@ -227,7 +190,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "\"Eu firmei uma Aliança com meu servo, meu eleito, e eu fiz um juramento a Davi, meu servidor: Para sempre, no teu trono, firmarei tua linhagem, de geração em geração garantirei o teu reinado!\""
+              "text": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória."
             }
           ]
         },
@@ -235,7 +198,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Quão feliz é aquele povo que conhece a alegria: seguirá pelo caminho, sempre à luz de vossa face! Exultará de alegria em vosso nome dia a dia, e com grande entusiasmo exaltará vossa justiça."
+              "text": "O Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel."
             }
           ]
         },
@@ -243,7 +206,15 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Ele, então me invocará: 'Ó Senhor, vós sois meu Pai, sois meu Deus, sois meu Rochedo onde encontro a salvação!' Guardarei eternamente para ele a minha graça e com ele firmarei minha Aliança indissolúvel."
+              "text": "Os confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!"
+            }
+          ]
+        },
+        {
+          "role": "versicle",
+          "segments": [
+            {
+              "text": "Cantai salmos ao Senhor ao som da harpa e da cítara suave! Aclamai, com os clarins e as trombetas, ao Senhor, o nosso Rei!"
             }
           ]
         }
@@ -252,13 +223,13 @@
     {
       "kind": "second",
       "title": "Segunda Leitura",
-      "reference": "At 13,16-17.22-25",
+      "reference": "Tt 3,4-7 e Hb 1,1-6",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Missa da Vigília"
+              "text": "Missa da aurora"
             }
           ]
         },
@@ -266,7 +237,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura dos Atos dos Apóstolos"
+              "text": "Leitura da Carta de São Paulo a Tito"
             }
           ]
         },
@@ -274,31 +245,79 @@
           "role": "text",
           "segments": [
             {
-              "text": "Tendo chegado a Antioquia da Pisídia,"
+              "text": "Caríssimo:"
             },
             {
-              "verse": "16",
-              "text": "Paulo levantou-se, na sinagoga, fez um sinal com a mão e disse: \"Israelitas e vós que temeis a Deus, escutai!"
+              "verse": "4",
+              "text": "Manifestou-se a bondade de Deus, nosso Salvador, e o seu amor pelos homens:"
             },
             {
-              "verse": "17",
-              "text": "O Deus deste povo de Israel escolheu os nossos antepassados e fez deles um grande povo quando moravam como estrangeiros no Egito; e de lá os tirou com braço poderoso."
+              "verse": "5",
+              "text": "Ele salvou-nos, não por causa dos atos de justiça que tivéssemos praticado, mas por sua misericórdia, quando renascemos e fomos renovados no batismo pelo Espírito Santo,"
             },
             {
-              "verse": "22",
-              "text": "Em seguida, Deus fez surgir Davi como rei e assim testemunhou a seu respeito: 'Encontrei Davi, filho de Jessé, homem segundo o meu coração, que vai fazer em tudo a minha vontade'."
+              "verse": "6",
+              "text": "que ele derramou abundantemente sobre nós por meio de nosso Salvador Jesus Cristo."
             },
             {
-              "verse": "23",
-              "text": "Conforme prometera, da descendência de Davi Deus fez surgir para Israel um Salvador, que é Jesus."
+              "verse": "7",
+              "text": "Justificados assim pela sua graça, nos tornamos na esperança herdeiros da vida eterna."
+            }
+          ]
+        },
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Palavra do Senhor."
+            }
+          ]
+        },
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Missa do dia"
+            }
+          ]
+        },
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Segunda Leitura (Hb 1,1-6)"
+            }
+          ]
+        },
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Leitura da Carta aos Hebreus"
+            }
+          ]
+        },
+        {
+          "role": "text",
+          "segments": [
+            {
+              "text": "Muitas vezes e de muitos modos falou Deus outrora aos nossos pais, pelos profetas; nestes dias, que são os últimos, ele nos falou por meio do Filho, a quem ele constituiu herdeiro de todas as coisas e pelo qual também ele criou o universo. Este é o esplendor da glória do Pai,"
             },
             {
-              "verse": "24",
-              "text": "Antes que ele chegasse, João pregou um batismo de conversão para todo o povo de Israel."
+              "verse": "3",
+              "text": "a expressão do seu ser. Ele sustenta o universo com o poder de sua palavra. Tendo feito a purificação dos pecados, ele sentou-se à direita da majestade divina, nas alturas."
             },
             {
-              "verse": "25",
-              "text": "Estando para terminar sua missão, João declarou: 'Eu não sou aquele que pensais que eu seja! Mas vede: depois de mim vem aquele, do qual nem mereço desamarrar as sandálias'\"."
+              "verse": "4",
+              "text": "Ele foi colocado tanto acima dos anjos quanto o nome que ele herdou supera o nome deles."
+            },
+            {
+              "verse": "5",
+              "text": "De fato, a qual dos anjos Deus disse alguma vez: \"Tu és o meu Filho, eu hoje te gerei?\" Ou ainda: \"Eu serei para ele um Pai e ele será para mim um filho?\""
+            },
+            {
+              "verse": "6",
+              "text": "Mas, quando faz entrar o Primogênito no mundo, Deus diz: \"Todos os anjos devem adorá-lo!\""
             }
           ]
         },
@@ -323,113 +342,13 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Lc 1,67-79 e Mt 1,1-25",
+      "reference": "Lc 2,15-20 e Jo 1,1-18",
       "lines": [
         {
-          "role": "versicle",
-          "segments": [
-            {
-              "text": "Aleluia, Aleluia, Aleluia."
-            }
-          ]
-        },
-        {
-          "role": "versicle",
-          "segments": [
-            {
-              "text": "Ó Sol da manhã, ó Sol de justiça, da eterna luz esplendor: oh, vinde brilhar para o povo sentado, na sombra da morte."
-            }
-          ]
-        },
-        {
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo Lucas"
-            }
-          ]
-        },
-        {
-          "role": "response",
-          "segments": [
-            {
-              "text": "Glória a vós, Senhor."
-            }
-          ]
-        },
-        {
-          "role": "text",
-          "segments": [
-            {
-              "text": "Naquele tempo,"
-            },
-            {
-              "verse": "67",
-              "text": "Zacarias, o pai de João, repleto do Espírito Santo, profetizou, dizendo:"
-            },
-            {
-              "verse": "68",
-              "text": "\"Bendito seja o Senhor, Deus de Israel, porque a seu povo visitou e libertou."
-            },
-            {
-              "verse": "69",
-              "text": "Fez aparecer para nós uma força de salvação na casa de seu servo Davi,"
-            },
-            {
-              "verse": "70",
-              "text": "como tinha prometido desde outrora, pela boca de seus santos profetas,"
-            },
-            {
-              "verse": "71",
-              "text": "para nos salvar dos nossos inimigos e da mão de todos os que nos odeiam."
-            },
-            {
-              "verse": "72",
-              "text": "Ele usou de misericórdia para com nossos pais, recordando-se de sua santa aliança"
-            },
-            {
-              "verse": "73",
-              "text": "e do juramento que fez a nosso pai Abraão, para conceder-nos,"
-            },
-            {
-              "verse": "74",
-              "text": "que, sem temor e libertos das mãos dos inimigos, nós o sirvamos,"
-            },
-            {
-              "verse": "75",
-              "text": "com santidade e justiça, em sua presença, todos os nossos dias."
-            },
-            {
-              "verse": "76",
-              "text": "E tu, Menino, serás chamado profeta do Altíssimo, pois irás adiante do Senhor para preparar-lhe os caminhos,"
-            },
-            {
-              "verse": "77",
-              "text": "anunciando ao seu povo a salvação, pelo perdão dos seus pecados."
-            },
-            {
-              "verse": "78",
-              "text": "Graças à misericordiosa compaixão do nosso Deus, o sol que nasce do alto nos visitará,"
-            },
-            {
-              "verse": "79",
-              "text": "para iluminar os que jazem nas trevas e nas sombras da morte, e dirigir nossos passos no caminho da paz.\""
-            }
-          ]
-        },
-        {
-          "role": "rubric",
-          "segments": [
-            {
-              "text": "Missa da Vigília"
-            }
-          ]
-        },
-        {
-          "role": "rubric",
-          "segments": [
-            {
-              "text": "Evangelho (Mt 1,1-25)"
+              "text": "Missa aurora"
             }
           ]
         },
@@ -445,7 +364,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Amanhã será varrida da terra a iniquidade e sobre nós há de reinar o Salvador do mundo."
+              "text": "Glória a Deus nos altos céus, e paz na terra entre os homens, que ele ama. Aleluia."
             }
           ]
         },
@@ -453,7 +372,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo + segundo Mateus"
+              "text": "Proclamação do Evangelho de Jesus Cristo + segundo Lucas"
             }
           ]
         },
@@ -469,103 +388,159 @@
           "role": "text",
           "segments": [
             {
-              "text": "Livro da origem de Jesus Cristo, filho de Davi, filho de Abraão."
-            },
-            {
-              "verse": "2",
-              "text": "Abraão gerou Isaac; Isaac gerou Jacó; Jacó gerou Judá e seus irmãos."
-            },
-            {
-              "verse": "3",
-              "text": "Judá gerou Farés e Zara, cuja mãe era Tamar. Farés gerou Esrom; Esrom gerou Aram;"
-            },
-            {
-              "verse": "4",
-              "text": "Aram gerou Aminadab; Aminadab gerou Naasson; Naasson Gerou Salmon;"
-            },
-            {
-              "verse": "5",
-              "text": "Salmon gerou Booz, cuja mãe era Raab. Booz gerou Jobed, cuja mãe era Rute. Jobed gerou Jessé."
-            },
-            {
-              "verse": "6",
-              "text": "Jessé gerou o rei Davi. Davi gerou Salomão, daquela que tinha sido a mulher de Urias."
-            },
-            {
-              "verse": "7",
-              "text": "Salomão gerou Roboão; Roboão gerou Abias; Abias gerou Asa;"
-            },
-            {
-              "verse": "8",
-              "text": "Asa gerou Josafá; Josafá gerou Jorão; Jorão gerou Ozias;"
-            },
-            {
-              "verse": "9",
-              "text": "Ozias gerou Joatão; Joatão gerou Acaz; Acaz gerou Ezequias;"
-            },
-            {
-              "verse": "10",
-              "text": "Ezequias gerou Manassés; Manassés gerou Amon; Amon gerou Josias."
-            },
-            {
-              "verse": "11",
-              "text": "Josias gerou Jeconias e seus irmãos, no tempo do exílio na Babilônia."
-            },
-            {
-              "verse": "12",
-              "text": "Depois do exílio na Babilônia, Jeconias gerou Salatiel; Salatiel gerou Zorobabel;"
-            },
-            {
-              "verse": "13",
-              "text": "Zorobabel gerou Abiud; Abiud gerou Eliaquim; Eliaquim gerou Azor;"
-            },
-            {
-              "verse": "14",
-              "text": "Azor gerou Sadoc; Sadoc gerou Aquim; Aquim gerou Eliud;"
-            },
-            {
-              "verse": "15",
-              "text": "Eliud gerou Eleazar; Eleazar gerou Matã; Matã gerou Jacó."
+              "text": "Quando os anjos se afastaram, voltando para o céu, os pastores disseram entre si: \"Vamos a Belém ver este acontecimento que o Senhor nos revelou\"."
             },
             {
               "verse": "16",
-              "text": "Jacó gerou José, o esposo de Maria, da qual nasceu Jesus, que é chamado o Cristo."
+              "text": "Os pastores foram às pressas a Belém e encontraram Maria e José, e o recém-nascido deitado na manjedoura."
             },
             {
               "verse": "17",
-              "text": "Assim, as gerações desde Abraão até Davi são quatorze; de Davi até o exílio na Babilônia, quatorze; e do exílio na Babilônia até Cristo, quatorze."
+              "text": "Tendo-o visto, contaram o que lhes fora dito sobre o menino."
             },
             {
               "verse": "18",
-              "text": "A origem de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José, e, antes de viverem juntos, ela ficou grávida pela ação do Espírito Santo."
+              "text": "E todos os que ouviram os pastores ficaram maravilhados com aquilo que contavam."
             },
             {
               "verse": "19",
-              "text": "José, seu marido, era justo e, não querendo denunciá-Ia, resolveu abandonar Maria, em segredo."
+              "text": "Quanto a Maria, guardava todos esses fatos e meditava sobre eles em seu coração."
             },
             {
               "verse": "20",
-              "text": "Enquanto José pensava nisso, eis que o anjo do Senhor apareceu-lhe, em sonho, e lhe disse: \"José, filho de Davi, não tenhas medo de receber Maria como tua esposa, porque ela concebeu pela ação do Espírito Santo."
+              "text": "Os pastores voltaram, glorificando e louvando a Deus por tudo o que tinham visto e ouvido, conforme lhes tinha sido dito."
+            }
+          ]
+        },
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Palavra da Salvação."
+            }
+          ]
+        },
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Missa do dia"
+            }
+          ]
+        },
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Evangelho (Jo 1, 1-18)"
+            }
+          ]
+        },
+        {
+          "role": "versicle",
+          "segments": [
+            {
+              "text": "Aleluia, Aleluia, Aleluia."
+            }
+          ]
+        },
+        {
+          "role": "versicle",
+          "segments": [
+            {
+              "text": "Despontou o santo dia para nós: Ó nações, vinde adorar o Senhor Deus, porque hoje grande luz brilhou na terra!"
+            }
+          ]
+        },
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Proclamação do Evangelho de Jesus Cristo + segundo João"
+            }
+          ]
+        },
+        {
+          "role": "response",
+          "segments": [
+            {
+              "text": "Glória a vós, Senhor."
+            }
+          ]
+        },
+        {
+          "role": "text",
+          "segments": [
+            {
+              "text": "No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus."
             },
             {
-              "verse": "21",
-              "text": "Ela dará à luz um filho e tu lhe darás o nome de Jesus, pois ele vai salvar o seu povo dos seus pecados\"."
+              "verse": "2",
+              "text": "No princípio estava ela com Deus."
             },
             {
-              "verse": "22",
-              "text": "Tudo isso aconteceu para se cumprir o que o Senhor havia dito pelo profeta:"
+              "verse": "3",
+              "text": "Tudo foi feito por ela, e sem ela nada se fez de tudo que foi feito."
             },
             {
-              "verse": "23",
-              "text": "\"Eis que a virgem conceberá e dará à luz um filho. Ele será chamado pelo nome de Emanuel, que significa: Deus está conosco\","
+              "verse": "4",
+              "text": "Nela estava a vida, e a vida era a luz dos homens."
             },
             {
-              "verse": "24",
-              "text": "Quando acordou, José fez conforme o anjo do Senhor havia mandado: e aceitou sua esposa."
+              "verse": "5",
+              "text": "E a luz brilha nas trevas, e as trevas não conseguiram dominá-la."
             },
             {
-              "verse": "25",
-              "text": "E sem ter relações com ela, Maria deu à luz um filho. E José deu ao Menino o nome de Jesus."
+              "verse": "6",
+              "text": "Surgiu um homem enviado por Deus; seu nome era João."
+            },
+            {
+              "verse": "7",
+              "text": "Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele."
+            },
+            {
+              "verse": "8",
+              "text": "Ele não era a luz, mas veio para dar testemunho da luz:"
+            },
+            {
+              "verse": "9",
+              "text": "daquele que era a luz de verdade, que, vindo ao mundo, ilumina todo ser humano."
+            },
+            {
+              "verse": "10",
+              "text": "A Palavra estava no mundo - e o mundo foi feito por meio dela - mas o mundo não quis conhecê-la."
+            },
+            {
+              "verse": "11",
+              "text": "Veio para o que era seu, e os seus não a acolheram."
+            },
+            {
+              "verse": "12",
+              "text": "Mas, a todos que a receberam, deu-lhes capacidade de se tornarem filhos de Deus isto é, aos que acreditam em seu nome,"
+            },
+            {
+              "verse": "13",
+              "text": "pois estes não nasceram do sangue nem da vontade da carne nem da vontade do varão, mas de Deus mesmo."
+            },
+            {
+              "verse": "14",
+              "text": "E a Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como filho unigênito, cheio de graça e de verdade."
+            },
+            {
+              "verse": "15",
+              "text": "Dele, João dá testemunho, clamando: \"Este é aquele de quem eu disse: O que vem depois de mim passou à minha frente, porque ele existia antes de mim\"."
+            },
+            {
+              "verse": "16",
+              "text": "De sua plenitude todos nós recebemos graça por graça."
+            },
+            {
+              "verse": "17",
+              "text": "Pois por meio de Moisés foi dada a Lei, mas a graça e a verdade nos chegaram através de Jesus Cristo."
+            },
+            {
+              "verse": "18",
+              "text": "A Deus, ninguém jamais viu. Mas o Unigênito de Deus, que está na intimidade do Pai, ele no-lo deu a conhecer."
             }
           ]
         },
