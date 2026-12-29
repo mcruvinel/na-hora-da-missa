@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T03:20:49-03:00",
+  "generatedAt": "2026-12-29T03:14:42-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-28",
-  "celebration": "Os Santos Inocentes, mártires – Festa",
-  "color": "vermelho",
+  "date": "2026-12-29",
+  "celebration": "5º Dia na Oitava de Natal",
+  "color": "branco",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "1Jo 1,5-2,2",
+      "reference": "1Jo 2,3-11",
       "lines": [
         {
           "role": "rubric",
@@ -26,32 +26,40 @@
               "text": "Caríssimos,"
             },
             {
+              "verse": "3",
+              "text": "para saber que conhecemos Jesus, vejamos se guardamos os seus mandamentos."
+            },
+            {
+              "verse": "4",
+              "text": "Quem diz: \"Eu conheço a Deus\", mas não guarda os seus mandamentos, é mentiroso, e a verdade não está nele."
+            },
+            {
               "verse": "5",
-              "text": "a mensagem, que ouvimos de Jesus Cristo e vos anunciamos, é esta: Deus é luz e nele não há trevas."
+              "text": "Naquele, porém, que guarda a sua palavra, o amor de Deus é plenamente realizado. O critério para saber se estamos com Jesus é este:"
             },
             {
               "verse": "6",
-              "text": "Se dissermos que estamos em comunhão com ele, mas andamos nas trevas, estamos mentindo e não nos guiamos pela verdade."
+              "text": "quem diz que permanece nele, deve também proceder como ele procedeu."
             },
             {
               "verse": "7",
-              "text": "Mas, se andamos na luz, como ele está na luz, então estamos em comunhão uns com os outros, e o sangue de seu Filho Jesus nos purifica de todo pecado."
+              "text": "Caríssimos, não vos comunico um mandamento novo, mas um mandamento antigo, que recebestes desde o início; este mandamento antigo é a palavra que ouvistes."
             },
             {
               "verse": "8",
-              "text": "Se dissermos que não temos pecado, estamo-nos enganando a nós mesmos, e a verdade não está dentro de nós."
+              "text": "No entanto, o que vos escrevo é um mandamento novo - que é verdadeiro nele e em vós -, pois que as trevas passam e já brilha a luz verdadeira."
             },
             {
               "verse": "9",
-              "text": "Se reconhecermos nossos pecados, então Deus se mostra fiel e justo, para nos perdoar os pecados e nos purificar de toda culpa."
+              "text": "Aquele que diz estar na luz, mas odeia o seu irmão, ainda está nas trevas."
             },
             {
               "verse": "10",
-              "text": "Se dissermos que nunca pecamos, fazemos dele um mentiroso e sua palavra não está dentro de nós. 2,1 Meus filhinhos, escrevo isto para que não pequeis. No entanto, se alguém pecar, temos junto do Pai um Defensor: Jesus Cristo, o Justo."
+              "text": "O que ama o seu irmão permanece na luz e não corre perigo de tropeçar."
             },
             {
-              "verse": "2",
-              "text": "Ele é a vítima de expiação pelos nossos pecados, e não só pelos nossos, mas também pelos pecados do mundo inteiro."
+              "verse": "11",
+              "text": "Mas o que odeia o seu irmão está nas trevas, caminha nas trevas, e não sabe aonde vai, porque as trevas ofuscaram os seus olhos."
             }
           ]
         },
@@ -76,13 +84,13 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 123(124),2-3.4-5.7b-8 (R. 7a)",
+      "reference": "Sl 95(96),1-2a.2b-3.5b-6 (R. 11a)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Nossa alma como um pássaro escapou do laço que lhe armara o caçador."
+              "text": "O céu se rejubile e exulte a terra!"
             }
           ]
         },
@@ -90,7 +98,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Nossa alma como um pássaro escapou do laço que lhe armara o caçador."
+              "text": "O céu se rejubile e exulte a terra!"
             }
           ]
         },
@@ -98,7 +106,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Se o Senhor não estivesse ao nosso lado, quando os homens investiram contra nós, com certeza nos teriam devorado no furor de sua ira contra nós."
+              "text": "Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu santo nome!"
             }
           ]
         },
@@ -106,7 +114,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Então as águas nos teriam submergido, a correnteza nos teria arrastado, e então, por sobre nós teriam passado essas águas sempre mais impetuosas."
+              "text": "Dia após dia anunciai sua salvação, manifestai a sua glória entre as nações, e entre os povos do universo seus prodígios!"
             }
           ]
         },
@@ -114,7 +122,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "O laço arrebentou-se de repente, e assim nós conseguimos libertar-nos. O nosso auxílio está no nome do Senhor, do Senhor que fez o céu e fez a terra!"
+              "text": "Foi o Senhor e nosso Deus quem fez os céus: diante dele vão a glória e a majestade, e o seu templo, que beleza e esplendor!"
             }
           ]
         }
@@ -123,7 +131,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Mt 2,13-18",
+      "reference": "Lc 2,22-35",
       "lines": [
         {
           "role": "versicle",
@@ -137,7 +145,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "A vós, ó Deus, louvamos, a vós, Senhor, cantamos; vos louva o exército dos vossos santos mártires!"
+              "text": "Sois a luz que brilhará para os gentios e para a glória de Israel, o vosso povo."
             }
           ]
         },
@@ -145,7 +153,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo Mateus."
+              "text": "Proclamação do Evangelho de Jesus Cristo segundo Lucas."
             }
           ]
         },
@@ -161,28 +169,60 @@
           "role": "text",
           "segments": [
             {
-              "verse": "13",
-              "text": "Depois que os magos partiram, o Anjo do Senhor apareceu em sonho a José e lhe disse: \"Levanta-te, pega o menino e sua mãe e foge para o Egito! Fica lá até que eu te avise! Porque Herodes vai procurar o menino para matá-lo\"."
+              "verse": "22",
+              "text": "Quando se completaram os dias para a purificação da mãe e do filho, conforme a Lei de Moisés, Maria e José levaram Jesus a Jerusalém, a fim de apresentá-lo ao Senhor."
             },
             {
-              "verse": "14",
-              "text": "José levantou-se de noite, pegou o menino e sua mãe, e partiu para o Egito."
+              "verse": "23",
+              "text": "Conforme está escrito na Lei do Senhor: \"Todo primogênito do sexo masculino deve ser consagrado ao Senhor\"."
             },
             {
-              "verse": "15",
-              "text": "Ali ficou até à morte de Herodes, para se cumprir o que o Senhor havia dito pelo profeta: \"Do Egito chamei o meu Filho\"."
+              "verse": "24",
+              "text": "Foram também oferecer o sacrifício - um par de rolas ou dois pombinhos - como está ordenado na Lei do Senhor."
             },
             {
-              "verse": "16",
-              "text": "Quando Herodes percebeu que os magos o haviam enganado, ficou muito furioso. Mandou matar todos os meninos de Belém e de todo o território vizinho, de dois anos para baixo, exatamente conforme o tempo indicado pelos magos."
+              "verse": "25",
+              "text": "Em Jerusalém, havia um homem chamado Simeão, o qual era justo e piedoso, e esperava a consolação do povo de Israel. O Espírito Santo estava com ele"
             },
             {
-              "verse": "17",
-              "text": "Então se cumpriu o que foi dito pelo profeta Jeremias:"
+              "verse": "26",
+              "text": "e lhe havia anunciado que não morreria antes de ver o Messias que vem do Senhor."
             },
             {
-              "verse": "18",
-              "text": "\"Ouviu-se um grito em Ramá, choro e grande lamento: é Raquel que chora seus filhos, e não quer ser consolada, porque eles não existem mais\"."
+              "verse": "27",
+              "text": "Movido pelo Espírito, Simeão veio ao Templo. Quando os pais trouxeram o menino Jesus para cumprir o que a Lei ordenava,"
+            },
+            {
+              "verse": "28",
+              "text": "Simeão tomou o menino nos braços e bendisse a Deus:"
+            },
+            {
+              "verse": "29",
+              "text": "\"Agora, Senhor, conforme a tua promessa, podes deixar teu servo partir em paz;"
+            },
+            {
+              "verse": "30",
+              "text": "porque meus olhos viram a tua salvação,"
+            },
+            {
+              "verse": "31",
+              "text": "que preparaste diante de todos os povos:"
+            },
+            {
+              "verse": "32",
+              "text": "luz para iluminar as nações e glória do teu povo Israel\"."
+            },
+            {
+              "verse": "33",
+              "text": "O pai e a mãe de Jesus estavam admirados com o que diziam a respeito dele."
+            },
+            {
+              "verse": "34",
+              "text": "Simeão os abençoou e disse a Maria, a mãe de Jesus: \"Este menino vai ser causa tanto de queda como de reerguimento para muitos em Israel. Ele será um sinal de contradição."
+            },
+            {
+              "verse": "35",
+              "text": "Assim serão revelados os pensamentos de muitos corações. Quanto a ti, uma espada te traspassará a alma\"."
             }
           ]
         },
