@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T03:14:05-03:00",
+  "generatedAt": "2026-12-31T03:14:31-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-30",
-  "celebration": "6º Dia na Oitava de Natal",
+  "date": "2026-12-31",
+  "celebration": "7º Dia na Oitava de Natal",
   "color": "branco",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "1Jo 2,12-17",
+      "reference": "1Jo 2,18-21",
       "lines": [
         {
           "role": "rubric",
@@ -23,28 +23,20 @@
           "role": "text",
           "segments": [
             {
-              "verse": "12",
-              "text": "Eu vos escrevo, filhinhos: os vossos pecados foram perdoados por meio do seu nome."
+              "verse": "18",
+              "text": "Filhinhos, esta é a última hora. Ouvistes dizer que o Anticristo virá. Com efeito, muitos anticristos já apareceram. Por isso, sabemos que chegou a última hora."
             },
             {
-              "verse": "13",
-              "text": "Eu vos escrevo, pais: vós conheceis aquele que é desde o princípio. Eu vos escrevo, jovens: vós vencestes o Maligno."
+              "verse": "19",
+              "text": "Eles saíram do nosso meio, mas não eram dos nossos, pois se fossem realmente dos nossos, teriam permanecido conosco. Mas era necessário ficar claro que nem todos são dos nossos."
             },
             {
-              "verse": "14",
-              "text": "Já vos escrevi, filhinhos: vós conheceis o Pai. Já vos escrevi, jovens: vós sois fortes, a Palavra de Deus permanece em vós, e vencestes o Maligno."
+              "verse": "20",
+              "text": "Vós já recebestes a unção do Santo, e todos tendes conhecimento."
             },
             {
-              "verse": "15",
-              "text": "Não ameis o mundo, nem o que há no mundo. Se alguém ama o mundo, não está nele o amor do Pai."
-            },
-            {
-              "verse": "16",
-              "text": "Porque tudo o que há no mundo – as paixões da natureza, a concupiscência dos olhos e a ostentação da riqueza – não vem do Pai, mas do mundo."
-            },
-            {
-              "verse": "17",
-              "text": "Ora, o mundo passa, e também a sua concupiscência; mas aquele que faz a vontade de Deus permanece para sempre."
+              "verse": "21",
+              "text": "Se eu vos escrevi, não é porque ignorais a verdade, mas porque a conheceis, e porque nenhuma mentira provém da verdade."
             }
           ]
         },
@@ -69,7 +61,7 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 95(96),7-8a.8b-9.10 (R. 11a)",
+      "reference": "Sl 95(96),1-2.11-12.13 (R. 11a)",
       "lines": [
         {
           "role": "versicle",
@@ -91,7 +83,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Ó família das nações, dai ao Senhor, ó nações, dai ao Senhor poder e glória, dai-lhe a glória que é devida ao seu nome!"
+              "text": "Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu santo nome! Dia após dia anunciai sua salvação."
             }
           ]
         },
@@ -99,7 +91,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Oferecei um sacrifício nos seus átrios, adorai-o no esplendor da santidade, terra inteira, estremecei diante dele!"
+              "text": "O céu se rejubile e exulte a terra, aplauda o mar com o que vive em suas águas; os campos com seus frutos rejubilem e exultem as florestas e as matas"
             }
           ]
         },
@@ -107,7 +99,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Publicai entre as nações: \"Reina o Senhor!\" Ele firmou o universo inabalável, e os povos ele julga com justiça."
+              "text": "na presença do Senhor, pois ele vem, porque vem para julgar a terra inteira. Governará o mundo todo com justiça, e os povos julgará com lealdade."
             }
           ]
         }
@@ -116,7 +108,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Lc 2,36-40",
+      "reference": "Jo 1,1-18",
       "lines": [
         {
           "role": "versicle",
@@ -130,7 +122,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Um dia sagrado brilhou para nós: Nações, vinde todas adorar o Senhor: pois hoje desceu grande luz sobre a terra!"
+              "text": "A palavra se fez carne, entre nós ela habitou; e todos os que a acolheram, de Deus filhos se tornaram."
             }
           ]
         },
@@ -138,7 +130,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo Lucas."
+              "text": "Proclamação do Evangelho de Jesus Cristo segundo João."
             }
           ]
         },
@@ -154,27 +146,76 @@
           "role": "text",
           "segments": [
             {
-              "text": "Naquele tempo,"
+              "verse": "1",
+              "text": "No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus."
             },
             {
-              "verse": "36",
-              "text": "havia também uma profetisa, chamada Ana, filha de Fanuel, da tribo de Aser. Era de idade muito avançada; quando jovem, tinha sido casada e vivera sete anos com o marido."
+              "verse": "2",
+              "text": "No princípio estava ela com Deus."
             },
             {
-              "verse": "37",
-              "text": "Depois ficara viúva, e agora já estava com oitenta e quatro anos. Não saía do Templo, dia e noite servindo a Deus com jejuns e orações."
+              "verse": "3",
+              "text": "Tudo foi feito por ela e sem ela nada se fez de tudo que foi feito."
             },
             {
-              "verse": "38",
-              "text": "Ana chegou nesse momento e pôs-se a louvar a Deus e a falar do menino a todos os que esperavam a libertação de Jerusalém."
+              "verse": "4",
+              "text": "Nela estava a vida, e a vida era a luz dos homens."
             },
             {
-              "verse": "39",
-              "text": "Depois de cumprirem tudo, conforme a Lei do Senhor, voltaram à Galileia, para Nazaré, sua cidade."
+              "verse": "5",
+              "text": "E a luz brilha nas trevas, e as trevas não conseguiram dominá-la."
             },
             {
-              "verse": "40",
-              "text": "O menino crescia e tornava-se forte, cheio de sabedoria; e a graça de Deus estava com ele."
+              "verse": "6",
+              "text": "Surgiu um homem enviado por Deus; Seu nome era João."
+            },
+            {
+              "verse": "7",
+              "text": "Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele."
+            },
+            {
+              "verse": "8",
+              "text": "Ele não era a luz, mas veio para dar testemunho da luz:"
+            },
+            {
+              "verse": "9",
+              "text": "daquele que era a luz de verdade, que, vindo ao mundo, ilumina todo ser humano."
+            },
+            {
+              "verse": "10",
+              "text": "A Palavra estava no mundo - e o mundo foi feito por meio dela - mas o mundo não quis conhecê-la."
+            },
+            {
+              "verse": "11",
+              "text": "Veio para o que era seu, e os seus não a acolheram."
+            },
+            {
+              "verse": "12",
+              "text": "Mas, a todos que a receberam, deu-lhes capacidade de se tornarem filhos de Deus isto é, aos que acreditam em seu nome,"
+            },
+            {
+              "verse": "13",
+              "text": "pois estes não nasceram do sangue nem da vontade da carne nem da vontade do varão, mas de Deus mesmo."
+            },
+            {
+              "verse": "14",
+              "text": "E a Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como filho unigênito, cheio de graça e de verdade."
+            },
+            {
+              "verse": "15",
+              "text": "Dele, João dá testemunho, clamando: \"Este é aquele de quem eu disse: 'O que vem depois de mim passou à minha frente, porque ele existia antes de mim' \"."
+            },
+            {
+              "verse": "16",
+              "text": "De sua plenitude todos nós recebemos graça por graça."
+            },
+            {
+              "verse": "17",
+              "text": "Pois por meio de Moisés foi dada a Lei, mas a graça e a verdade nos chegaram através de Jesus Cristo."
+            },
+            {
+              "verse": "18",
+              "text": "A Deus, ninguém jamais viu. Mas o Unigênito de Deus, que está na intimidade do Pai, ele no-lo deu a conhecer."
             }
           ]
         },
