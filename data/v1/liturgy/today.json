@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T03:14:31-03:00",
+  "generatedAt": "2027-01-01T03:15:23-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2026-12-31",
-  "celebration": "7º Dia na Oitava de Natal",
+  "date": "2027-01-01",
+  "celebration": "Santa Maria, Mãe de Deus",
   "color": "branco",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "1Jo 2,18-21",
+      "reference": "Nm 6,22-27",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura da Primeira Carta de São João."
+              "text": "Leitura do Livro dos Números."
             }
           ]
         },
@@ -23,20 +23,28 @@
           "role": "text",
           "segments": [
             {
-              "verse": "18",
-              "text": "Filhinhos, esta é a última hora. Ouvistes dizer que o Anticristo virá. Com efeito, muitos anticristos já apareceram. Por isso, sabemos que chegou a última hora."
+              "verse": "22",
+              "text": "O Senhor falou a Moisés, dizendo:"
             },
             {
-              "verse": "19",
-              "text": "Eles saíram do nosso meio, mas não eram dos nossos, pois se fossem realmente dos nossos, teriam permanecido conosco. Mas era necessário ficar claro que nem todos são dos nossos."
+              "verse": "23",
+              "text": "\"Fala a Aarão e a seus filhos: Ao abençoar os filhos de Israel, dizei-lhes:"
             },
             {
-              "verse": "20",
-              "text": "Vós já recebestes a unção do Santo, e todos tendes conhecimento."
+              "verse": "24",
+              "text": "O Senhor te abençoe e te guarde!"
             },
             {
-              "verse": "21",
-              "text": "Se eu vos escrevi, não é porque ignorais a verdade, mas porque a conheceis, e porque nenhuma mentira provém da verdade."
+              "verse": "25",
+              "text": "'O Senhor faça brilhar sobre ti a sua face, e se compadeça de ti!"
+            },
+            {
+              "verse": "26",
+              "text": "O Senhor volte para ti o seu rosto e te dê a paz!'"
+            },
+            {
+              "verse": "27",
+              "text": "Assim invocarão o meu nome sobre os filhos de Israel, e eu os abençoarei\"."
             }
           ]
         },
@@ -61,13 +69,13 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 95(96),1-2.11-12.13 (R. 11a)",
+      "reference": "Sl 66(67),2-3.5.6.8 (R. 2a)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "O céu se rejubile e exulte a terra!"
+              "text": "Que Deus nos dê a sua graça e sua bênção."
             }
           ]
         },
@@ -75,7 +83,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "O céu se rejubile e exulte a terra!"
+              "text": "Que Deus nos dê a sua graça e sua bênção."
             }
           ]
         },
@@ -83,7 +91,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu santo nome! Dia após dia anunciai sua salvação."
+              "text": "Que Deus nos dê a sua graça e sua bênção, e sua face resplandeça sobre nós! Que na terra se conheça o seu caminho e a sua salvação por entre os povos."
             }
           ]
         },
@@ -91,7 +99,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "O céu se rejubile e exulte a terra, aplauda o mar com o que vive em suas águas; os campos com seus frutos rejubilem e exultem as florestas e as matas"
+              "text": "Exulte de alegria a terra inteira, pois julgais o universo com justiça; os povos governais com retidão, e guiais, em toda a terra, as nações."
             }
           ]
         },
@@ -99,7 +107,62 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "na presença do Senhor, pois ele vem, porque vem para julgar a terra inteira. Governará o mundo todo com justiça, e os povos julgará com lealdade."
+              "text": "Que as nações vos glorifiquem, ó Senhor, que todas as nações vos glorifiquem! Que o Senhor e nosso Deus nos abençoe, e o respeitem os confins de toda a terra!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "second",
+      "title": "Segunda Leitura",
+      "reference": "Gl 4,4-7",
+      "lines": [
+        {
+          "role": "rubric",
+          "segments": [
+            {
+              "text": "Leitura da Carta de São Paulo aos Gálatas."
+            }
+          ]
+        },
+        {
+          "role": "text",
+          "segments": [
+            {
+              "text": "Irmãos:"
+            },
+            {
+              "verse": "4",
+              "text": "Quando se completou o tempo previsto, Deus enviou o seu Filho, nascido de uma mulher, nascido sujeito à Lei,"
+            },
+            {
+              "verse": "5",
+              "text": "a fim de resgatar os que eram sujeitos à Lei e para que todos recebêssemos a filiação adotiva."
+            },
+            {
+              "verse": "6",
+              "text": "E porque sois filhos, Deus enviou aos nossos corações o Espírito do seu Filho, que clama: Abá - ó Pai!"
+            },
+            {
+              "verse": "7",
+              "text": "Assim já não és mais escravo, mas filho; e se és filho, és também herdeiro: tudo isso, por graça de Deus."
+            }
+          ]
+        },
+        {
+          "role": "versicle",
+          "segments": [
+            {
+              "text": "Palavra do Senhor."
+            }
+          ]
+        },
+        {
+          "role": "response",
+          "segments": [
+            {
+              "text": "Graças a Deus."
             }
           ]
         }
@@ -108,7 +171,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Jo 1,1-18",
+      "reference": "Lc 2,16-21",
       "lines": [
         {
           "role": "versicle",
@@ -122,7 +185,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "A palavra se fez carne, entre nós ela habitou; e todos os que a acolheram, de Deus filhos se tornaram."
+              "text": "De muitos modos, Deus outrora nos falou pelos profetas; nestes tempos derradeiros, nos falou pelo seu Filho."
             }
           ]
         },
@@ -130,7 +193,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo João."
+              "text": "Proclamação do Evangelho de Jesus Cristo segundo Lucas."
             }
           ]
         },
@@ -146,76 +209,31 @@
           "role": "text",
           "segments": [
             {
-              "verse": "1",
-              "text": "No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus."
-            },
-            {
-              "verse": "2",
-              "text": "No princípio estava ela com Deus."
-            },
-            {
-              "verse": "3",
-              "text": "Tudo foi feito por ela e sem ela nada se fez de tudo que foi feito."
-            },
-            {
-              "verse": "4",
-              "text": "Nela estava a vida, e a vida era a luz dos homens."
-            },
-            {
-              "verse": "5",
-              "text": "E a luz brilha nas trevas, e as trevas não conseguiram dominá-la."
-            },
-            {
-              "verse": "6",
-              "text": "Surgiu um homem enviado por Deus; Seu nome era João."
-            },
-            {
-              "verse": "7",
-              "text": "Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele."
-            },
-            {
-              "verse": "8",
-              "text": "Ele não era a luz, mas veio para dar testemunho da luz:"
-            },
-            {
-              "verse": "9",
-              "text": "daquele que era a luz de verdade, que, vindo ao mundo, ilumina todo ser humano."
-            },
-            {
-              "verse": "10",
-              "text": "A Palavra estava no mundo - e o mundo foi feito por meio dela - mas o mundo não quis conhecê-la."
-            },
-            {
-              "verse": "11",
-              "text": "Veio para o que era seu, e os seus não a acolheram."
-            },
-            {
-              "verse": "12",
-              "text": "Mas, a todos que a receberam, deu-lhes capacidade de se tornarem filhos de Deus isto é, aos que acreditam em seu nome,"
-            },
-            {
-              "verse": "13",
-              "text": "pois estes não nasceram do sangue nem da vontade da carne nem da vontade do varão, mas de Deus mesmo."
-            },
-            {
-              "verse": "14",
-              "text": "E a Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como filho unigênito, cheio de graça e de verdade."
-            },
-            {
-              "verse": "15",
-              "text": "Dele, João dá testemunho, clamando: \"Este é aquele de quem eu disse: 'O que vem depois de mim passou à minha frente, porque ele existia antes de mim' \"."
+              "text": "Naquele tempo,"
             },
             {
               "verse": "16",
-              "text": "De sua plenitude todos nós recebemos graça por graça."
+              "text": "os pastores foram às pressas a Belém e encontraram Maria e José, e o recém-nascido, deitado na manjedoura."
             },
             {
               "verse": "17",
-              "text": "Pois por meio de Moisés foi dada a Lei, mas a graça e a verdade nos chegaram através de Jesus Cristo."
+              "text": "Tendo-o visto, contaram o que lhes fora dito sobre o menino."
             },
             {
               "verse": "18",
-              "text": "A Deus, ninguém jamais viu. Mas o Unigênito de Deus, que está na intimidade do Pai, ele no-lo deu a conhecer."
+              "text": "E todos os que ouviram os pastores ficaram maravilhados com aquilo que contavam."
+            },
+            {
+              "verse": "19",
+              "text": "Quanto a Maria, guardava todos estes fatos e meditava sobre eles em seu coração."
+            },
+            {
+              "verse": "20",
+              "text": "Os pastores voltaram, glorificando e louvando a Deus por tudo que tinham visto e ouvido, conforme lhes tinha sido dito."
+            },
+            {
+              "verse": "21",
+              "text": "Quando se completaram os oito dias para a circuncisão do menino, deram-lhe o nome de Jesus, como fora chamado pelo anjo antes de ser concebido."
             }
           ]
         },
