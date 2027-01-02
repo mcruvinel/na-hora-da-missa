@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T03:15:23-03:00",
+  "generatedAt": "2027-01-02T03:12:56-03:00",
   "source": "https://liturgia.cancaonova.com/pb/",
-  "date": "2027-01-01",
-  "celebration": "Santa Maria, Mãe de Deus",
+  "date": "2027-01-02",
+  "celebration": "Santos Basílio Magno e Gregório Nazianzeno, bispos e doutores da Igreja",
   "color": "branco",
   "readings": [
     {
       "kind": "first",
       "title": "Primeira Leitura",
-      "reference": "Nm 6,22-27",
+      "reference": "1Jo 2,22-28",
       "lines": [
         {
           "role": "rubric",
           "segments": [
             {
-              "text": "Leitura do Livro dos Números."
+              "text": "Leitura da Primeira Carta de São João."
             }
           ]
         },
@@ -23,28 +23,35 @@
           "role": "text",
           "segments": [
             {
+              "text": "Caríssimos,"
+            },
+            {
               "verse": "22",
-              "text": "O Senhor falou a Moisés, dizendo:"
+              "text": "quem é mentiroso, senão aquele que nega que Jesus é o Cristo? O Anticristo é aquele que nega o Pai e o Filho."
             },
             {
               "verse": "23",
-              "text": "\"Fala a Aarão e a seus filhos: Ao abençoar os filhos de Israel, dizei-lhes:"
+              "text": "Todo aquele que nega o Filho, também não possui o Pai. Quem confessa o Filho, possui também o Pai."
             },
             {
               "verse": "24",
-              "text": "O Senhor te abençoe e te guarde!"
+              "text": "Permaneça dentro de vós aquilo que ouvistes desde o princípio. Se o que ouvistes desde o princípio permanecer em vós, permanecereis com o Filho e com o Pai."
             },
             {
               "verse": "25",
-              "text": "'O Senhor faça brilhar sobre ti a sua face, e se compadeça de ti!"
+              "text": "E esta é a promessa que ele nos fez: a vida eterna."
             },
             {
               "verse": "26",
-              "text": "O Senhor volte para ti o seu rosto e te dê a paz!'"
+              "text": "Escrevo isto a respeito dos que procuram desencaminhar-vos."
             },
             {
               "verse": "27",
-              "text": "Assim invocarão o meu nome sobre os filhos de Israel, e eu os abençoarei\"."
+              "text": "Quanto a vós mesmos, a unção que recebestes da parte de Jesus permanece convosco, e não tendes necessidade de que alguém vos ensine. A sua unção vos ensina tudo, e ela é verdadeira e não mentirosa. Por isso, conforme a unção de Jesus vos ensinou, permanecei nele."
+            },
+            {
+              "verse": "28",
+              "text": "Então, agora, filhinhos, permanecei nele. Assim poderemos ter plena confiança, quando ele se manifestar, e não seremos vergonhosamente afastados dele, quando da sua vinda."
             }
           ]
         },
@@ -69,13 +76,13 @@
     {
       "kind": "psalm",
       "title": "Responsório",
-      "reference": "Sl 66(67),2-3.5.6.8 (R. 2a)",
+      "reference": "Responsório Sl 97(98),1.2-3ab.3cd-4 (R. 3a)",
       "lines": [
         {
           "role": "versicle",
           "segments": [
             {
-              "text": "Que Deus nos dê a sua graça e sua bênção."
+              "text": "Os confins do universo contemplaram a salvação do nosso Deus."
             }
           ]
         },
@@ -83,7 +90,7 @@
           "role": "response",
           "segments": [
             {
-              "text": "Que Deus nos dê a sua graça e sua bênção."
+              "text": "Os confins do universo contemplaram a salvação do nosso Deus."
             }
           ]
         },
@@ -91,7 +98,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Que Deus nos dê a sua graça e sua bênção, e sua face resplandeça sobre nós! Que na terra se conheça o seu caminho e a sua salvação por entre os povos."
+              "text": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória."
             }
           ]
         },
@@ -99,7 +106,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Exulte de alegria a terra inteira, pois julgais o universo com justiça; os povos governais com retidão, e guiais, em toda a terra, as nações."
+              "text": "O Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel."
             }
           ]
         },
@@ -107,62 +114,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "Que as nações vos glorifiquem, ó Senhor, que todas as nações vos glorifiquem! Que o Senhor e nosso Deus nos abençoe, e o respeitem os confins de toda a terra!"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": "second",
-      "title": "Segunda Leitura",
-      "reference": "Gl 4,4-7",
-      "lines": [
-        {
-          "role": "rubric",
-          "segments": [
-            {
-              "text": "Leitura da Carta de São Paulo aos Gálatas."
-            }
-          ]
-        },
-        {
-          "role": "text",
-          "segments": [
-            {
-              "text": "Irmãos:"
-            },
-            {
-              "verse": "4",
-              "text": "Quando se completou o tempo previsto, Deus enviou o seu Filho, nascido de uma mulher, nascido sujeito à Lei,"
-            },
-            {
-              "verse": "5",
-              "text": "a fim de resgatar os que eram sujeitos à Lei e para que todos recebêssemos a filiação adotiva."
-            },
-            {
-              "verse": "6",
-              "text": "E porque sois filhos, Deus enviou aos nossos corações o Espírito do seu Filho, que clama: Abá - ó Pai!"
-            },
-            {
-              "verse": "7",
-              "text": "Assim já não és mais escravo, mas filho; e se és filho, és também herdeiro: tudo isso, por graça de Deus."
-            }
-          ]
-        },
-        {
-          "role": "versicle",
-          "segments": [
-            {
-              "text": "Palavra do Senhor."
-            }
-          ]
-        },
-        {
-          "role": "response",
-          "segments": [
-            {
-              "text": "Graças a Deus."
+              "text": "Os confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!"
             }
           ]
         }
@@ -171,7 +123,7 @@
     {
       "kind": "gospel",
       "title": "Evangelho",
-      "reference": "Lc 2,16-21",
+      "reference": "Jo 1,19-28",
       "lines": [
         {
           "role": "versicle",
@@ -185,7 +137,7 @@
           "role": "versicle",
           "segments": [
             {
-              "text": "De muitos modos, Deus outrora nos falou pelos profetas; nestes tempos derradeiros, nos falou pelo seu Filho."
+              "text": "Depois de ter falado, no passado, aos nossos pais pelos profetas muitas vezes, em nossos dias Deus falou-nos por seu Filho."
             }
           ]
         },
@@ -193,7 +145,7 @@
           "role": "rubric",
           "segments": [
             {
-              "text": "Proclamação do Evangelho de Jesus Cristo segundo Lucas."
+              "text": "Proclamação do Evangelho de Jesus Cristo segundo João."
             }
           ]
         },
@@ -209,31 +161,43 @@
           "role": "text",
           "segments": [
             {
-              "text": "Naquele tempo,"
-            },
-            {
-              "verse": "16",
-              "text": "os pastores foram às pressas a Belém e encontraram Maria e José, e o recém-nascido, deitado na manjedoura."
-            },
-            {
-              "verse": "17",
-              "text": "Tendo-o visto, contaram o que lhes fora dito sobre o menino."
-            },
-            {
-              "verse": "18",
-              "text": "E todos os que ouviram os pastores ficaram maravilhados com aquilo que contavam."
-            },
-            {
-              "verse": "19",
-              "text": "Quanto a Maria, guardava todos estes fatos e meditava sobre eles em seu coração."
+              "text": "Este foi o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas para perguntar: \"Quem és tu?\""
             },
             {
               "verse": "20",
-              "text": "Os pastores voltaram, glorificando e louvando a Deus por tudo que tinham visto e ouvido, conforme lhes tinha sido dito."
+              "text": "João confessou e não negou. Confessou: \"Eu não sou o Messias\"."
             },
             {
               "verse": "21",
-              "text": "Quando se completaram os oito dias para a circuncisão do menino, deram-lhe o nome de Jesus, como fora chamado pelo anjo antes de ser concebido."
+              "text": "Eles perguntaram: \"Quem és, então? És tu Elias?\" João respondeu: \"Não sou\". Eles perguntaram: \"És o Profeta?\" Ele respondeu: \"Não\"."
+            },
+            {
+              "verse": "22",
+              "text": "Perguntaram então: \"Quem és, afinal? Temos que levar uma resposta para aqueles que nos enviaram. O que dizes de ti mesmo?\""
+            },
+            {
+              "verse": "23",
+              "text": "João declarou: \"Eu sou a voz que grita no deserto: 'Aplainai o caminho do Senhor' - conforme disse o profeta Isaías\"."
+            },
+            {
+              "verse": "24",
+              "text": "Ora, os que tinham sido enviados pertenciam aos fariseus"
+            },
+            {
+              "verse": "25",
+              "text": "e perguntaram: \"Por que então andas batizando, se não és o Messias, nem Elias, nem o Profeta?\""
+            },
+            {
+              "verse": "26",
+              "text": "João respondeu: \"Eu batizo com água; mas no meio de vós está aquele que vós não conheceis,"
+            },
+            {
+              "verse": "27",
+              "text": "e que vem depois de mim. Eu não mereço desamarrar a correia de suas sandálias\"."
+            },
+            {
+              "verse": "28",
+              "text": "Isso aconteceu em Betânia além do Jordão, onde João estava batizando."
             }
           ]
         },
